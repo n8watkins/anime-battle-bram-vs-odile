@@ -1,0 +1,1833 @@
+{
+ "title": "Wrong Island",
+ "episode": "Episode 1: The city of lamps",
+ "logline": "A ferryman rows facing the place he wants to reach, so he always lands on the wrong island. On this one the giants only exist in the dark, and the captain who keeps the lamps lit thinks he is one of them. Their duel puts the lamps out.",
+ "story": [
+  "Wherry is a ferryman with one passenger, one oar and a terrible sense of direction. He is looking for Port Sunday. He has found Vigil, a city where every street lamp burns all night, because where it is dark, giants stand.",
+  "He breaks one without looking up from his map. Captain Tamsin Tallow, who keeps the lamps, sees a man strolling through the dark and draws the only sensible conclusion: he must be a giant too. She attacks. Then she melts his only map, and he wakes up.",
+  "Their duel is beautiful and stupid. Every exchange costs the city more light, until the biggest lamp of all, the clock, goes out. In the dark, the rings open. Every ring is a face.",
+  "He can crack giants, but they heal. She can burn them, but only from inside. Together it works, until the whole sky leans down and she runs out of light. So an apprentice throws his lamp at the sky. Then an old lady. Then everyone.",
+  "She climbs the falling lamps with him on a rope. He hits the sky. It opens like shutters, and Pip sees his first morning. Then Wherry gets a new map, sits down facing the sun, and rows with all his strength in the wrong direction."
+ ],
+ "seconds": 90.0,
+ "clips": [
+  {
+   "id": 1,
+   "name": "Wrong island",
+   "start": 0,
+   "tempo": "Auto",
+   "genre": "Fight",
+   "purpose": "The danger, the rule, the joke and the title, all in the first ten seconds",
+   "state": "Night. The only street lamp that still works is flickering.",
+   "pictures": [
+    "Wherry",
+    "The Unlit",
+    "The oar, the pole and the map",
+    "Auntie Bo",
+    "Vigil",
+    "Frame 1",
+    "Frame 2",
+    "Frame 3",
+    "Frame 4",
+    "Frame 5"
+   ],
+   "sheets": [
+    "wherry",
+    "unlit",
+    "weapons",
+    "bo",
+    "vigil"
+   ],
+   "prompt": "PICTURES\nPicture 1 is Wherry: face, clothes and build. Picture 2 is the Unlit, the slate giants. Picture 3 is the exact size and shape of the oar, the pole and the map. Picture 4 is Auntie Bo, the old lady on the gift box. Picture 5 is the city: layout and buildings. Pictures 6 to 10 are the storyboard for shots 1 to 5: copy their framing, poses and look.\n\nFILM\nHand-drawn 2D anime. Wherry is the broad bearded man in the marigold cork vest with the long wooden oar. He stands in the middle of the picture, except in shot 3, where he is on the LEFT and the fist comes from the RIGHT. The giants are black slate with a gold-edged black disc for a face.\n\nAT THE START\nNight. The only street lamp that still works is flickering.\n\nEDIT\n5 shots, hard cuts only. Every shot keeps its written length. Action starts on the first frame of each shot. Where a camera line names more than one view, cut between them inside that shot. Full speed, no slow motion.\n\nSHOT 1 [0.0 to 3.0 s], look of picture 6: blue engraving. The street lamp flickers. Each time it goes dark, a giant of black slate stands over the street and its fist is falling. Each time it comes back on, the street is empty. At the end the lamp bursts and the fist keeps coming. The man never looks up from his map. Camera: low, a few steps in front of him, slow push in. Sound: the whoosh of the fist at full volume, cut dead to lamp buzz and paper rustle whenever the light is on.\n\nSHOT 2 [3.0 to 5.0 s], look of picture 7: blue engraving. He frowns at his map, turns it upside down in one quick snap and nods, satisfied. Behind his head four giant knuckles grow until they fill the sky. He does not notice. Wherry says, a small puzzled hum: \"Huh.\" Camera: dead centre, medium close-up, locked. Sound: a muffled hush, one crackle of paper.\n\nSHOT 3 [5.0 to 7.0 s], look of picture 8: orange linocut print. A house-sized fist drops and stops dead against the flat of his oar. Then the picture is almost still. Only the rope end at his waist and a few crumbs of slate move. A thin jagged crack starts at the giant's knuckles and creeps up its arm. The man keeps reading. Camera: flat, straight-on wide, dead still. Sound: one wooden clack, like a door knocker, then total silence.\n\nSHOT 4 [7.0 to 11.0 s], look of picture 9: orange linocut print. He walks toward the camera, folding his map, and never looks back. Behind him the giant stands frozen. Then a wave tears up the street from behind, throws paving stones aside and blows the giant upward into tumbling slabs. In the last second the slabs begin to slide back together behind his back. Camera: low, moving backward in front of him. Sound: bare footsteps that never stop, then the biggest hit so far.\n\nSHOT 5 [11.0 to 15.0 s], look of picture 10: blue engraving. The old lady sits with folded arms and says her line without moving her face. Then the camera rises fast, straight up the face of the city, past thousands of blue-white lamps, and stops on two small figures on the highest roof who are looking down. Auntie Bo says, flat, unimpressed: \"This is not my stop.\" Camera: close on Auntie Bo, then one fast rise to the top of the city. Sound: water against wood, then wind and a thousand lamps buzzing past.\n\nSOUND\nSound effects and the written lines only. No music.\n\nKEEP\nThe same faces, clothes, weapons and left-right positions in every shot. Whatever breaks stays broken, except the giant, whose slabs slide back together at the end of shot 4. No spinning camera and no shaky camera, unless a camera line asks for it. No captions, no logos, no extra people."
+  },
+  {
+   "id": 2,
+   "name": "What are you?",
+   "start": 15,
+   "tempo": "Auto",
+   "genre": "Fight",
+   "purpose": "A misunderstanding, two art styles colliding, and the one thing that wakes him up",
+   "state": "Wherry still has his map and his whole vest. The city is lit, except for one dark street.",
+   "pictures": [
+    "Wherry",
+    "Captain Tamsin Tallow",
+    "The oar, the pole and the map",
+    "Pip",
+    "Frame 6",
+    "Frame 7",
+    "Frame 8",
+    "Frame 9",
+    "Frame 10"
+   ],
+   "sheets": [
+    "wherry",
+    "tamsin",
+    "weapons",
+    "pip"
+   ],
+   "prompt": "PICTURES\nPicture 1 is Wherry: face, clothes and build. Picture 2 is Tamsin: face, clothes and build. Picture 3 is the exact size and shape of the oar, the pole and the map. Picture 4 is Pip, the apprentice. Pictures 5 to 9 are the storyboard for shots 1 to 5: copy their framing, poses and look.\n\nFILM\nHand-drawn 2D anime. Wherry is the broad bearded man in the marigold cork vest with the long wooden oar. He is always on the LEFT, except in shot 2, where the stone statue is on the left and he stands in the middle. Tamsin is the tall woman in the candle-white coat cut into strips, with a plaited crown and a long black lamp pole. She is always on the RIGHT.\n\nAT THE START\nWherry still has his map and his whole vest. The city is lit, except for one dark street.\n\nEDIT\n5 shots, hard cuts only. Every shot keeps its written length. Action starts on the first frame of each shot. Where a camera line names more than one view, cut between them inside that shot. Full speed, no slow motion.\n\nSHOT 1 [0.0 to 4.0 s], look of picture 5: blue engraving. The apprentice points down, delighted. The captain does not move, only her coat strips blow. Then she steps sideways into the lamp beside her: it flares white, goes dark, and she is gone. The apprentice stands alone in the dark. Pip says, thrilled, whispering loudly: \"He's walking through the dark!\" Tamsin says, cold, low: \"Only giants can.\" Camera: straight down into the street, then a low angle on the two of them. Sound: coat strips snapping in the wind, then one glass chime and darkness.\n\nSHOT 2 [4.0 to 7.0 s], look of picture 6: blue engraving. The stone statue is at the far left edge. He is in the middle, facing left toward it, the lamp head on his back on the right. He holds the map out to the statue and waits politely for an answer. Behind his ear the lamp glass slowly turns white, and a black hand presses against it from the inside. He does not notice. Wherry says, polite, friendly: \"Excuse me. Is this Port Sunday?\" Camera: two-shot of man and statue, slow creep toward the lamp glass. Sound: a quiet square at night, then one rising glass note.\n\nSHOT 3 [7.0 to 9.0 s], look of picture 7: left half orange print, right half blue engraving. The instant of contact. Glass shards fly outward, a ring of force spreads, her coat strips whip forward. He only moves his eyes. The left half stays orange print and the right half stays blue engraving. Camera: locked, one hard shake on contact. Sound: glass burst, hot steel on wood, a ring that keeps ringing.\n\nSHOT 4 [9.0 to 12.0 s], look of picture 8: left half orange print, right half blue engraving. She pushes with both arms until they shake. He does not move. Steam rises from the crossed weapons. He thinks for a moment, then lifts his map into the picture and shows it to her. Tamsin says, through clenched teeth: \"What are you?\" Wherry says, honest, a little sad: \"Lost.\" Camera: tight two-shot, very slow push in. Sound: hot steel hissing on wet wood, stone cracking under bare feet.\n\nSHOT 5 [12.0 to 15.0 s], look of picture 9: orange linocut print. A glowing line melts down the middle of the map. The two halves sag and slide out of the frame like a falling curtain. Behind them his eyes are wide open, staring straight at us. He does not blink. Wherry says, quiet, no joke in it: \"That was my only map.\" Camera: the map drops like a curtain, then a slow push in on his eyes. Sound: a hiss, paper slumping, then rope pulling tight and one low drum.\n\nSOUND\nSound effects and the written lines only. No music.\n\nKEEP\nThe same faces, clothes, weapons and left-right positions in every shot. Whatever breaks stays broken. No spinning camera and no shaky camera, unless a camera line asks for it. No captions, no logos, no extra people."
+  },
+  {
+   "id": 3,
+   "name": "The duel",
+   "start": 30,
+   "tempo": "Rapid",
+   "genre": "Fight",
+   "purpose": "Two complete fighting styles. Every exchange costs the city light, and neither of them notices",
+   "state": "His map is gone. His eyes are now wide open and sharp and stay that way.",
+   "pictures": [
+    "Wherry",
+    "Captain Tamsin Tallow",
+    "The oar, the pole and the map",
+    "Pip",
+    "Vigil",
+    "Frame 11",
+    "Frame 12",
+    "Frame 13",
+    "Frame 14",
+    "Frame 15"
+   ],
+   "sheets": [
+    "wherry",
+    "tamsin",
+    "weapons",
+    "pip",
+    "vigil"
+   ],
+   "prompt": "PICTURES\nPicture 1 is Wherry: face, clothes and build. Picture 2 is Tamsin: face, clothes and build. Picture 3 is the exact size and shape of the oar, the pole and the map. Picture 4 is Pip, the apprentice. Picture 5 is the city: layout and buildings. Pictures 6 to 10 are the storyboard for shots 1 to 5: copy their framing, poses and look.\n\nFILM\nHand-drawn 2D anime. Wherry is the broad bearded man in the marigold cork vest with the long wooden oar. He is always on the LEFT. Tamsin is the tall woman in the candle-white coat cut into strips, with a plaited crown and a long black lamp pole. She is always on the RIGHT.\n\nAT THE START\nHis map is gone. His eyes are now wide open and sharp and stay that way.\n\nEDIT\n5 shots, hard cuts only. Every shot keeps its written length. Action starts on the first frame of each shot. Where a camera line names more than one view, cut between them inside that shot. Full speed, no slow motion.\n\nSHOT 1 [0.0 to 2.5 s], look of picture 6: orange linocut print. He slams the oar into the ground. The whole street lifts in one long ripple and rolls away from the camera like a rug being shaken out. Carts, stalls and lamp posts fly off it. Three lit lamps tumble high in the air and one flashes white. Camera: low, just behind his shoulder, the street rolls away from us. Sound: deep wood hit, one huge snap like a carpet, then thousands of stones landing.\n\nSHOT 2 [2.5 to 5.5 s], look of picture 7: blue engraving. He leans just out of the way, three times. Each time the captain flashes out of a different lamp, swings once and is gone, and that lamp goes dark. A cart, a barrel and a signpost sag apart like melting wax. Two cork blocks drop off his vest and he looks down at the gap. Camera: high angle, locked, the picture tips a little on the last cut. Sound: three glass chimes, each followed by a hiss and a heavy slump.\n\nSHOT 3 [5.5 to 9.0 s], look of picture 8: first orange print, then blue engraving, then both, split down the middle. He runs up the wall, pushing off with his oar like a boatman. She stabs down at him out of a wall lamp. His next stroke knocks the lamp off the wall and throws her out into the air. Camera: three hard cuts, the first two looking up the wall, the last one looking straight down it at the city far below. Sound: oar on stone, glass, oar on iron, each higher than the last.\n\nSHOT 4 [9.0 to 11.0 s], look of picture 9: left half orange print, right half blue engraving. The two silhouettes hang in the air, oar and pole crossed in an X. Only rope ends and coat strips move. From the crossing point a clean, round darkness grows over the glowing clock face, until only a thin bright ring is left. Camera: dead centre, locked. Sound: every sound so far in one hit, then the clock stops.\n\nSHOT 5 [11.0 to 15.0 s], look of picture 10: blue engraving. She stares down. Row after row of lamps goes out below her, faster and faster, from the tower down to the sea. The glass bulbs on her chest strap burst one by one. Then a close-up: the apprentice cups one last tiny lamp in both hands. Tamsin says, barely a whisper: \"The lamps.\" Camera: slow push past her toward the dying city, then a close-up of two hands. Sound: lamps popping out like falling dominoes, faster and faster, then one small flame.\n\nSOUND\nSound effects and the written lines only. No music.\n\nKEEP\nThe same faces, clothes, weapons and left-right positions in every shot. Whatever breaks stays broken. No spinning camera and no shaky camera, unless a camera line asks for it. No captions, no logos, no extra people."
+  },
+  {
+   "id": 4,
+   "name": "Lights out",
+   "start": 45,
+   "tempo": "Auto",
+   "genre": "Thriller",
+   "purpose": "The horror drop, the giants, and the truce",
+   "state": "Every lamp in the city is out. His eyes are wide open and sharp. Two cork blocks are missing from the right front of his vest. The bulbs on her chest strap are broken and dark.",
+   "pictures": [
+    "Wherry",
+    "Captain Tamsin Tallow",
+    "The Unlit",
+    "The oar, the pole and the map",
+    "Frame 16",
+    "Frame 17",
+    "Frame 18",
+    "Frame 19"
+   ],
+   "sheets": [
+    "wherry",
+    "tamsin",
+    "unlit",
+    "weapons"
+   ],
+   "prompt": "PICTURES\nPicture 1 is Wherry: face, clothes and build. Picture 2 is Tamsin: face, clothes and build. Picture 3 is the Unlit, the slate giants. Picture 4 is the exact size and shape of the oar, the pole and the map. Pictures 5 to 8 are the storyboard for shots 1 to 4: copy their framing, poses and look.\n\nFILM\nHand-drawn 2D anime. Wherry is the broad bearded man in the marigold cork vest with the long wooden oar. He is always on the LEFT. Tamsin is the tall woman in the candle-white coat cut into strips, with a plaited crown and a long black lamp pole. She is always on the RIGHT. The giants are black slate with a gold-edged black disc for a face.\n\nAT THE START\nEvery lamp in the city is out. His eyes are wide open and sharp. Two cork blocks are missing from the right front of his vest. The bulbs on her chest strap are broken and dark.\n\nEDIT\n4 shots, hard cuts only. Every shot keeps its written length. Action starts on the first frame of each shot. Where a camera line names more than one view, cut between them inside that shot. Full speed, no slow motion.\n\nSHOT 1 [0.0 to 3.5 s], look of picture 5: almost black, thin engraved edges. The two of them slowly step back to back. The small flame shrinks. As it gets darker, thin gold rings open one after another in the black sky above them, until there are dozens. Camera: low wide, locked, nothing hurries but the rings. Sound: breathing. One low hum is added for every ring.\n\nSHOT 2 [3.5 to 6.5 s], look of picture 6: almost black, thin engraved edges. Giants are suddenly standing everywhere. One arm sweeps through the picture from left to right, hits the woman and throws her out of the right side of the frame. A stone bridge on the right bursts. The man on the left is thrown back half a step and reaches after her, too late. Camera: the same locked wide, shoved sideways by the arm. Sound: no warning, full volume on the first frame.\n\nSHOT 3 [6.5 to 10.0 s], look of picture 7: almost black, thin engraved edges. The fist presses down and he sinks another hand's width into the stone without changing his face. A star-shaped crack opens in the fist and slowly closes again. The woman on the ground watches it. Then he tips the fist off to the left and dust rolls over the picture. Wherry says, deadpan, slightly out of breath: \"So. Not Port Sunday.\" Camera: low, over her shoulder. Sound: stone groaning under the whole line.\n\nSHOT 4 [10.0 to 15.0 s], look of picture 8: left half orange print, right half blue engraving. Her flame roars up and her coat strips lift. He shifts his grip on the oar. Three giants lean in from above. The two drawing styles stay on their own sides of the straight line between the two fighters. Tamsin says, an order: \"You crack them. I burn them.\" Wherry says, a deal: \"For a new map.\" Camera: slow, straight push in. Sound: the flame lights with a deep whoosh.\n\nSOUND\nSound effects and the written lines only. No music.\n\nKEEP\nThe same faces, clothes, weapons and left-right positions in every shot. Whatever breaks stays broken. No spinning camera and no shaky camera, unless a camera line asks for it. No captions, no logos, no extra people."
+  },
+  {
+   "id": 5,
+   "name": "Not enough light",
+   "start": 60,
+   "tempo": "Fast",
+   "genre": "Fight",
+   "purpose": "The team-up pays off, then something too big for two people, then the whole city helps",
+   "state": "His eyes are wide open and sharp. Two cork blocks are missing from his vest. Her chest bulbs are broken. The flame on her pole is blazing.",
+   "pictures": [
+    "Wherry",
+    "Captain Tamsin Tallow",
+    "The Unlit",
+    "The oar, the pole and the map",
+    "Vigil",
+    "Frame 20",
+    "Frame 21",
+    "Frame 22",
+    "Frame 23",
+    "Frame 24"
+   ],
+   "sheets": [
+    "wherry",
+    "tamsin",
+    "unlit",
+    "weapons",
+    "vigil"
+   ],
+   "prompt": "PICTURES\nPicture 1 is Wherry: face, clothes and build. Picture 2 is Tamsin: face, clothes and build. Picture 3 is the Unlit, the slate giants. Picture 4 is the exact size and shape of the oar, the pole and the map. Picture 5 is the city: layout and buildings. Pictures 6 to 10 are the storyboard for shots 1 to 5: copy their framing, poses and look.\n\nFILM\nHand-drawn 2D anime. Wherry is the broad bearded man in the marigold cork vest with the long wooden oar. He is always on the LEFT. Tamsin is the tall woman in the candle-white coat cut into strips, with a plaited crown and a long black lamp pole. She is always on the RIGHT. The giants are black slate with a gold-edged black disc for a face.\n\nAT THE START\nHis eyes are wide open and sharp. Two cork blocks are missing from his vest. Her chest bulbs are broken. The flame on her pole is blazing.\n\nEDIT\n5 shots, hard cuts only. Every shot keeps its written length. Action starts on the first frame of each shot. Where a camera line names more than one view, cut between them inside that shot. Full speed, no slow motion.\n\nSHOT 1 [0.0 to 3.0 s], look of picture 6: first orange print, then dark blue with sunrise colours bursting out. The oar hits the giant's chest and a star-shaped crack opens. One white line of light shoots into it. A heartbeat of stillness. Then the street lamps inside the giant come on one after another and it bursts open with sunrise colours. Camera: close on the hit, then a hard cut to the whole giant. Sound: crack, breath in, bloom.\n\nSHOT 2 [3.0 to 6.5 s], look of picture 7: blue engraving with sunrise colours bursting out. He swings in a full circle on the end of a rope, oar at full stretch, and cracks all three giants. The woman in white shoots through the three cracks as a thin white zig-zag. The giants burst open from inside one after another, from left to right, and sink behind the roofs. Camera: low above the roofs, looking up, locked. Sound: rope snapping tight, three cracks, then three deep warm blasts.\n\nSHOT 3 [6.5 to 9.0 s], look of picture 8: almost black, thin engraved edges. The enormous black lid with its gold edge presses down on the oar and the pole. The two people sink to their knees in two jolts, arms shaking. The oar bends. Chimneys snap, and the clock tower behind them breaks in the middle. Camera: low among the roofs, close behind the two of them. Sound: everything falls away under one enormous low note, then stone snapping.\n\nSHOT 4 [9.0 to 11.0 s], look of picture 9: almost black, thin engraved edges. The wind pulls at her collar and blows her flame out. The last thread of smoke leaves the empty cage and she stares at it. A big rope-wrapped hand comes in from the left and closes on the pole below hers. Tamsin says, small, honest: \"Not enough light.\" Camera: close-up, locked. Sound: roaring wind. The flame snaps out. The wind goes on.\n\nSHOT 5 [11.0 to 15.0 s], look of picture 10: almost black, thin engraved edges. The apprentice hurls one small lit lamp straight up. Behind him a window throws one. Then a whole street. Then the entire city throws its lamps at the sky at once. They tumble end over end like thrown stones. Camera: two close shots, then one locked wide up the hill of roofs. Sound: one tin clank and a whoosh. One more. Then thousands.\n\nSOUND\nSound effects and the written lines only. No music.\n\nKEEP\nThe same faces, clothes, weapons and left-right positions in every shot. Whatever breaks stays broken. No spinning camera and no shaky camera, unless a camera line asks for it. No captions, no logos, no extra people except the crowd of townspeople in shot 5."
+  },
+  {
+   "id": 6,
+   "name": "Good morning",
+   "start": 75,
+   "tempo": "Fast",
+   "genre": "Fight",
+   "purpose": "The finisher, the first sunrise in a hundred years, the reason he is always lost, and the loop",
+   "state": "His eyes are wide open and sharp until the sunrise, and sleepy again in the last two shots. Two cork blocks are missing from his vest. Her chest bulbs are broken. After the sunrise the cage on her pole is empty.",
+   "pictures": [
+    "Wherry",
+    "Captain Tamsin Tallow",
+    "The Unlit",
+    "Pip",
+    "Frame 25",
+    "Frame 26",
+    "Frame 27",
+    "Frame 28",
+    "Frame 29",
+    "Frame 30"
+   ],
+   "sheets": [
+    "wherry",
+    "tamsin",
+    "unlit",
+    "pip"
+   ],
+   "prompt": "PICTURES\nPicture 1 is Wherry: face, clothes and build. Picture 2 is Tamsin: face, clothes and build. Picture 3 is the Unlit, the slate giants. Picture 4 is Pip, the apprentice. Pictures 5 to 10 are the storyboard for shots 1 to 6: copy their framing, poses and look.\n\nFILM\nHand-drawn 2D anime. Wherry is the broad bearded man in the marigold cork vest with the long wooden oar. He is always on the LEFT. Tamsin is the tall woman in the candle-white coat cut into strips, with a plaited crown and a long black lamp pole. She is always on the RIGHT. The giants are black slate with a gold-edged black disc for a face.\n\nAT THE START\nHis eyes are wide open and sharp until the sunrise, and sleepy again in the last two shots. Two cork blocks are missing from his vest. Her chest bulbs are broken. After the sunrise the cage on her pole is empty.\n\nEDIT\n6 shots, hard cuts only. Every shot keeps its written length. Action starts on the first frame of each shot. Where a camera line names more than one view, cut between them inside that shot. Full speed, no slow motion.\n\nSHOT 1 [0.0 to 2.0 s], look of picture 5: almost black, thin engraved edges. She springs upward from lamp to lamp. Each lamp flares white under her boot, goes dark and drops away. Below her the big man is pulled up by a rope round one ankle, upside down, arms folded. Camera: racing straight up with them. Sound: a run of glass notes, climbing.\n\nSHOT 2 [2.0 to 3.5 s], look of picture 6: orange linocut print. He hangs at the top of the arc with the oar drawn back. Two gigantic slate walls full of houses close in slowly from both sides like shutters. Rope ends and small lamps drift. The orange sky spreads outward from the tip of his oar. Camera: extreme wide, hanging at the top of the arc. Sound: hundreds of tiny glass chimes, rising.\n\nSHOT 3 [3.5 to 6.0 s], look of picture 7: black and white, only the crack is red. The picture holds dead still for half a second. Then one jagged red crack runs across the whole black disc from edge to edge and the sea far below sinks into a bowl. A thin white line and a stream of small lights rush into the crack, and colour floods out of it. Camera: one held frame, then a locked wide. Sound: one hit, then complete silence until the lamps go in.\n\nSHOT 4 [6.0 to 9.5 s], look of picture 8: full sunrise colour with fine ink lines. The black sky folds open like shutters and sunlight pours in. Small lamps fall into the sea and splash gold. The boy on the ledge slowly lowers his lamp. Coat strips and rope ends move in the morning wind. Pip says, tiny voice, full of wonder: \"What is that?\" Tamsin says, soft, almost smiling: \"Morning.\" Camera: slow crane up behind them to the horizon. Sound: birds, small splashes, a light wind.\n\nSHOT 5 [9.5 to 13.0 s], look of picture 9: full sunrise colour with fine ink lines. He rows hard with two plain oars, staring at the sun, and the boat slides away to the left, backwards. The woman on the pier keeps pointing right. The boy looks after the boat. The old lady looks at the camera. Tamsin says, kindly: \"Port Sunday. That way.\" Pip says, baffled: \"He's rowing backwards.\" Camera: wide, locked, the joke plays in one frame. Sound: oars and gulls.\n\nSHOT 6 [13.0 to 15.0 s], look of picture 10: layered cut paper. The giant mole's paw drops toward him. He turns his map and does not notice. Wherry says, a short puzzled hum: \"Huh.\" Camera: exactly the framing of picture 10, locked, no cut inside this shot. Sound: one whoosh, loudest on the very last frame.\n\nSOUND\nSound effects and the written lines only. No music.\n\nKEEP\nThe same faces, clothes, weapons and left-right positions in every shot. Whatever breaks stays broken. No spinning camera and no shaky camera, unless a camera line asks for it. No captions, no logos, no extra people."
+  }
+ ],
+ "shots": [
+  {
+   "n": 1,
+   "clip": 1,
+   "d": 3.0,
+   "name": "Stay in the light",
+   "style": "NIGHT",
+   "refs": [
+    "wherry",
+    "unlit",
+    "vigil"
+   ],
+   "beats": [
+    [
+     0,
+     "The street lamp is out. A giant leans over the street and its house-sized fist is falling on a man reading a map."
+    ],
+    [
+     0.5,
+     "The lamp flickers on. No giant. An empty street. He tilts the map to the light."
+    ],
+    [
+     1.1,
+     "Out again. The giant is back and the fist is twice as close."
+    ],
+    [
+     1.6,
+     "On. Nothing there."
+    ],
+    [
+     2.2,
+     "The lamp bursts for good. The fist keeps coming."
+    ]
+   ],
+   "camera": "Low, a few steps in front of him, slow push in",
+   "sound": "The whoosh of the fist at full volume, cut dead to lamp buzz and paper rustle whenever the light is on",
+   "motion": "The street lamp flickers. Each time it goes dark, a giant of black slate stands over the street and its fist is falling. Each time it comes back on, the street is empty. At the end the lamp bursts and the fist keeps coming. The man never looks up from his map.",
+   "line": [],
+   "line_at": [],
+   "say": [],
+   "move": null,
+   "move_who": null,
+   "move_at": null,
+   "card": null,
+   "slot": null,
+   "picture_at": 1.35,
+   "edit": "Safest route: make two takes from the same camera position, one with the giant and one with the empty lit street, and cut between them on the flicker.",
+   "look": "blue engraving",
+   "start": 0.0,
+   "end": 3.0,
+   "image_prompt": "Redraw the attached storyboard frame as a finished film still. Keep its layout, poses, camera angle and left-right positions. Take faces, clothes and weapons from the attached character sheets.\n\nLow angle up a narrow, steep stone street at night. In the middle of the frame, a quarter of the frame tall, stands Wherry, a broad, sun-browned ferryman of about thirty with heavy sleepy eyelids, a short dark beard, black hair in a rough knot held by a wooden peg, a bulky marigold life-vest made of stitched cork blocks over a cream shirt, brick-red trousers rolled to the shin, cream rope wound round his waist and forearms, a brass ferry token on a cord round his neck, bare feet, and one dark wooden rowing oar, taller than he is, with a wide flat blade and a cream-painted tip. He holds a big paper map open in front of his chest and reads it calmly, completely unaware, the oar slung across his back. Its cover shows a black sailing boat with red sails and the words PORT SUNDAY. Beside him a dead iron street lamp carries a small enamel sign that reads STAY IN THE LIGHT. Behind the houses, black against a bank of pale silver fog, leans one of the Unlit, a giant six storeys tall and made of solid darkness: broken black slate plates, sloped mountain shoulders, very long heavy arms, a few dead street lamps it has swallowed stuck between the plates, and for a face a perfectly black round disc edged by a thin pale-gold ring of light, like a total eclipse. It looks straight down at him, and one house-sized fist, its four knuckles edged in pale gold, is already dropping straight onto him from the top of the frame.\n\nStyle: hand-drawn 2D anime film frame in a copperplate-engraving look: thin precise ink lines, dense cross-hatching in the shadows, indigo, slate and silver, cold blue-white lamplight, strong silhouettes. Vertical 9:16, one single picture, no panel borders, no captions, no watermark.",
+   "gen": 3,
+   "rest": null,
+   "shot_prompt": "Start exactly on the start frame and carry on from there. Whatever it already shows has already happened: do not repeat it or undo it. The street lamp flickers. Each time it goes dark, a giant of black slate stands over the street and its fist is falling. Each time it comes back on, the street is empty. At the end the lamp bursts and the fist keeps coming. The man never looks up from his map. Camera: low, a few steps in front of him, slow push in. Sound: the whoosh of the fist at full volume, cut dead to lamp buzz and paper rustle whenever the light is on. No music. Full speed, no slow motion. Keep faces, clothes, weapons, left-right positions and the drawing style exactly as in the start frame. Add no text, captions or extra people."
+  },
+  {
+   "n": 2,
+   "clip": 1,
+   "d": 2.0,
+   "name": "Upside down",
+   "style": "NIGHT",
+   "refs": [
+    "wherry",
+    "unlit"
+   ],
+   "beats": [
+    [
+     0,
+     "He frowns at the map. Its cover, facing us, shows a sailing boat and the words PORT SUNDAY."
+    ],
+    [
+     1.15,
+     "He turns it upside down. Now it makes sense."
+    ],
+    [
+     1.5,
+     "He nods. Behind his head, four gold-edged knuckles fill the sky."
+    ]
+   ],
+   "camera": "Dead centre, medium close-up, locked",
+   "sound": "A muffled hush, one crackle of paper",
+   "motion": "He frowns at his map, turns it upside down in one quick snap and nods, satisfied. Behind his head four giant knuckles grow until they fill the sky. He does not notice.",
+   "line": [
+    [
+     "Wherry",
+     "Huh."
+    ]
+   ],
+   "line_at": [
+    0.7
+   ],
+   "say": [
+    "a small puzzled hum"
+   ],
+   "move": null,
+   "move_who": null,
+   "move_at": null,
+   "card": null,
+   "slot": null,
+   "picture_at": 1.6,
+   "edit": "If the lettering melts while the map turns, cut between two stills on the snap.",
+   "look": "blue engraving",
+   "start": 3.0,
+   "end": 5.0,
+   "image_prompt": "Redraw the attached storyboard frame as a finished film still. Keep its layout, poses, camera angle and left-right positions. Take faces, clothes and weapons from the attached character sheets.\n\nMedium close-up, straight on, symmetrical, deadpan. Wherry, a broad, sun-browned man of about thirty with heavy sleepy eyelids, a short dark beard, black hair in a rough knot held by a wooden peg, and a bulky marigold life-vest made of stitched cork blocks holds a big crumpled paper map in front of his chest. We see its cover, upside down: a simple black sailing boat with red sails and the words PORT SUNDAY. One eyebrow is raised and he is nodding, satisfied. Pale-gold light falls on him from above. Right behind his head, sharp enough to count, the four gold-edged slate knuckles of a colossal fist fill the whole sky. He has not noticed.\n\nStyle: hand-drawn 2D anime film frame in a copperplate-engraving look: thin precise ink lines, dense cross-hatching in the shadows, indigo, slate and silver, cold blue-white lamplight, strong silhouettes. Vertical 9:16, one single picture, no panel borders, no captions, no watermark.",
+   "gen": 3,
+   "rest": null,
+   "shot_prompt": "Start exactly on the start frame and carry on from there. Whatever it already shows has already happened: do not repeat it or undo it. He has just turned his map upside down and it stays upside down, the boat's hull at the top. He looks at it for a moment and nods, satisfied. Behind his head the four giant knuckles come closer. He does not notice. Camera: dead centre, medium close-up, locked. Wherry says, a small satisfied hum: \"Huh.\" Sound: a muffled hush, one crackle of paper. No music. Full speed, no slow motion. Keep faces, clothes, weapons, left-right positions and the drawing style exactly as in the start frame. Add no text, captions or extra people."
+  },
+  {
+   "n": 3,
+   "clip": 1,
+   "d": 2.0,
+   "name": "No look",
+   "style": "PRINT",
+   "refs": [
+    "wherry",
+    "unlit",
+    "weapons"
+   ],
+   "beats": [
+    [
+     0,
+     "Eyes still on the map, he puts the oar up with one hand. The flat of the blade meets the fist and the fist stops dead."
+    ],
+    [
+     0.12,
+     "The whole frame flips to orange print. Nothing moves."
+    ],
+    [
+     1.3,
+     "One thin crack starts at the giant's knuckles."
+    ]
+   ],
+   "camera": "Flat, straight-on wide, dead still",
+   "sound": "One wooden clack, like a door knocker, then total silence",
+   "motion": "A house-sized fist drops and stops dead against the flat of his oar. Then the picture is almost still. Only the rope end at his waist and a few crumbs of slate move. A thin jagged crack starts at the giant's knuckles and creeps up its arm. The man keeps reading.",
+   "line": [],
+   "line_at": [],
+   "say": [],
+   "move": null,
+   "move_who": null,
+   "move_at": null,
+   "card": null,
+   "slot": null,
+   "picture_at": 1.5,
+   "edit": null,
+   "look": "orange linocut print",
+   "start": 5.0,
+   "end": 7.0,
+   "image_prompt": "Redraw the attached storyboard frame as a finished film still. Keep its layout, poses, camera angle and left-right positions. Take faces, clothes and weapons from the attached character sheets.\n\nFlat, straight-on wide view, full figure, he faces us, total stillness. On the left Wherry, a broad, sun-browned ferryman of about thirty with heavy sleepy eyelids, a short dark beard, black hair in a rough knot held by a wooden peg, a bulky marigold life-vest made of stitched cork blocks over a cream shirt, brick-red trousers rolled to the shin, cream rope wound round his waist and forearms, a brass ferry token on a cord round his neck, bare feet, and one dark wooden rowing oar, taller than he is, with a wide flat blade and a cream-painted tip. He is still looking down at the paper map in the hand on the left side of the picture. Its cover shows a black sailing boat with red sails and the words PORT SUNDAY. His other arm, on the right side of the picture next to the fist, holds the oar straight up, one-handed and lazy, and the flat of its blade has stopped a house-sized black slate fist dead. The giant's arm runs out of the top right corner. Fist and arm are one solid black shape against a flat marigold sky, with one jagged cream crack just starting at the knuckles.\n\nStyle: hand-drawn 2D anime film frame in a bold linocut-print look: thick black brush contours, flat inks in marigold, vermilion and cream, slightly misregistered colour, paper grain, any sun rays in two shades of marigold, huge simple shapes, the picture running off every edge. Vertical 9:16, one single picture, no panel borders, no captions, no watermark.",
+   "gen": 3,
+   "rest": null,
+   "shot_prompt": "Start exactly on the start frame and carry on from there. Whatever it already shows has already happened: do not repeat it or undo it. The fist has already stopped dead against the flat of his oar and stays there. The picture is almost still. Only the rope end at his waist and a few crumbs of slate move. The thin jagged crack creeps from the giant's knuckles up its arm. The man keeps reading. Camera: flat, straight-on wide, dead still. Sound: near silence, a few crumbs of slate falling. No music. Full speed, no slow motion. Keep faces, clothes, weapons, left-right positions and the drawing style exactly as in the start frame. Add no text, captions or extra people."
+  },
+  {
+   "n": 4,
+   "clip": 1,
+   "d": 4.0,
+   "name": "The late hit",
+   "style": "PRINT",
+   "refs": [
+    "wherry",
+    "unlit"
+   ],
+   "beats": [
+    [
+     0,
+     "He walks toward us, folding the map. The giant stands frozen behind him."
+    ],
+    [
+     2.1,
+     "The wake of his swing finally arrives. It tears up the street and blows the giant upward into tumbling slate."
+    ],
+    [
+     2.35,
+     "Title: WRONG ISLAND."
+    ],
+    [
+     3.2,
+     "Behind his back the pieces slide together again. He has not noticed."
+    ]
+   ],
+   "camera": "Low, moving backward in front of him",
+   "sound": "Bare footsteps that never stop, then the biggest hit so far",
+   "motion": "He walks toward the camera, folding his map, and never looks back. Behind him the giant stands frozen. Then a wave tears up the street from behind, throws paving stones aside and blows the giant upward into tumbling slabs. In the last second the slabs begin to slide back together behind his back.",
+   "line": [],
+   "line_at": [],
+   "say": [],
+   "move": "Wake",
+   "move_who": "Wherry",
+   "move_at": 1.55,
+   "card": "WRONG ISLAND",
+   "slot": null,
+   "picture_at": 2.75,
+   "edit": null,
+   "look": "orange linocut print",
+   "start": 7.0,
+   "end": 11.0,
+   "image_prompt": "Redraw the attached storyboard frame as a finished film still. Keep its layout, poses, camera angle and left-right positions. Take faces, clothes and weapons from the attached character sheets.\n\nWherry, a broad, sun-browned ferryman of about thirty with heavy sleepy eyelids, a short dark beard, black hair in a rough knot held by a wooden peg, a bulky marigold life-vest made of stitched cork blocks over a cream shirt, brick-red trousers rolled to the shin, cream rope wound round his waist and forearms, a brass ferry token on a cord round his neck, bare feet, and one dark wooden rowing oar, taller than he is, with a wide flat blade and a cream-painted tip walks straight toward us down the middle of a narrow street, calmly folding a paper map, eyes half closed, the oar over his shoulder. The map is folded small, so only the black sailing boat with red sails shows, no words. Behind him a colossal black slate giant with a round black disc for a face has just been blown upward into tumbling slabs, and a huge V-shaped wave of marigold and vermilion paving stones rips up the street behind him like the wake of a boat. The slabs leave one wide empty wedge of flat marigold sky between them, from the middle of the frame to the top edge.\n\nStyle: hand-drawn 2D anime film frame in a bold linocut-print look: thick black brush contours, flat inks in marigold, vermilion and cream, slightly misregistered colour, paper grain, any sun rays in two shades of marigold, huge simple shapes, the picture running off every edge. Vertical 9:16, one single picture, no panel borders, no captions, no watermark.",
+   "gen": 4,
+   "rest": null,
+   "shot_prompt": "Start exactly on the start frame and carry on from there. Whatever it already shows has already happened: do not repeat it or undo it. He walks toward the camera, folding his map, and never looks back. Behind him the giant is already blown apart: its slabs tumble upward on both sides while a wave of paving stones tears up the street to the left and right of him. In the last second the slabs begin to slide back together behind his back. Camera: low, moving backward in front of him. Sound: one huge crash of stone right at the start, slabs and paving stones clattering, and bare footsteps that never stop. No music. Full speed, no slow motion. Keep faces, clothes, weapons, left-right positions and the drawing style exactly as in the start frame. Add no text, captions or extra people."
+  },
+  {
+   "n": 5,
+   "clip": 1,
+   "d": 4.0,
+   "name": "The city of lamps",
+   "style": "NIGHT",
+   "refs": [
+    "bo",
+    "vigil"
+   ],
+   "beats": [
+    [
+     0,
+     "Auntie Bo, arms folded, on a wedding present in a small orange ferry."
+    ],
+    [
+     1.9,
+     "The camera shoots straight up through thousands of cold lamps."
+    ],
+    [
+     3.3,
+     "It lands on two small figures beside a lamp on the highest roof. They are already looking down."
+    ]
+   ],
+   "camera": "Close on Auntie Bo, then one fast rise to the top of the city",
+   "sound": "Water against wood, then wind and a thousand lamps buzzing past",
+   "motion": "The old lady sits with folded arms and says her line without moving her face. Then the camera rises fast, straight up the face of the city, past thousands of blue-white lamps, and stops on two small figures on the highest roof who are looking down.",
+   "line": [
+    [
+     "Auntie Bo",
+     "This is not my stop."
+    ]
+   ],
+   "line_at": [
+    0.15
+   ],
+   "say": [
+    "flat, unimpressed"
+   ],
+   "move": null,
+   "move_who": null,
+   "move_at": null,
+   "card": null,
+   "slot": null,
+   "picture_at": 0.9,
+   "edit": null,
+   "look": "blue engraving",
+   "start": 11.0,
+   "end": 15.0,
+   "image_prompt": "Redraw the attached storyboard frame as a finished film still. Keep its layout, poses, camera angle and left-right positions. Take faces, clothes and weapons from the attached character sheets.\n\nEpic vertical view from the water. Vigil, a steep stone city stacked up a sea rock under a moonless, almost black night sky, with thousands of blue-white street lamps on black iron posts, narrow stairs, arched bridges and slate roofs, towers up behind the whole frame above a black sea and runs off the top edge. Halfway up, one single street is completely dark and a column of dust still rises from it. In the near foreground, large in the middle of the frame, a flat-bottomed wooden ferryboat painted faded marigold is tied to a stone pier, and in it sits Auntie Bo, a tiny, round, permanently unimpressed old lady in a plum travelling coat and a flowered headscarf, sitting on an enormous wedding gift box tied with cream ribbon, arms folded, staring flatly at us. The boat and her red flowered headscarf are the only warm colours in the picture.\n\nStyle: hand-drawn 2D anime film frame in a copperplate-engraving look: thin precise ink lines, dense cross-hatching in the shadows, indigo, slate and silver, cold blue-white lamplight, strong silhouettes. Vertical 9:16, one single picture, no panel borders, no captions, no watermark.",
+   "gen": 4,
+   "rest": null,
+   "shot_prompt": "Start exactly on the start frame and carry on from there. Whatever it already shows has already happened: do not repeat it or undo it. The old lady sits with folded arms and says her line without moving her face. Then the camera rises fast, straight up the face of the city, past thousands of blue-white lamps, and stops on two small figures on the highest roof who are looking down. Camera: close on Auntie Bo, then one fast rise to the top of the city. Auntie Bo says, flat, unimpressed: \"This is not my stop.\" Sound: water against wood, then wind and a thousand lamps buzzing past. No music. Full speed, no slow motion. Keep faces, clothes, weapons, left-right positions and the drawing style exactly as in the start frame. Add no text, captions or extra people."
+  },
+  {
+   "n": 6,
+   "clip": 2,
+   "d": 4.0,
+   "name": "Only giants can",
+   "style": "NIGHT",
+   "refs": [
+    "tamsin",
+    "pip",
+    "wherry"
+   ],
+   "beats": [
+    [
+     0,
+     "From above: a small orange figure strolls down a street where every lamp is dead."
+    ],
+    [
+     1.75,
+     "Beside a lamp on the highest roof. Pip is thrilled. Tamsin is not."
+    ],
+    [
+     3.4,
+     "She steps sideways into the lamp. It flares white, goes out, and she is gone."
+    ]
+   ],
+   "camera": "Straight down into the street, then a low angle on the two of them",
+   "sound": "Coat strips snapping in the wind, then one glass chime and darkness",
+   "motion": "The apprentice points down, delighted. The captain does not move, only her coat strips blow. Then she steps sideways into the lamp beside her: it flares white, goes dark, and she is gone. The apprentice stands alone in the dark.",
+   "line": [
+    [
+     "Pip",
+     "He's walking through the dark!"
+    ],
+    [
+     "Tamsin",
+     "Only giants can."
+    ]
+   ],
+   "line_at": [
+    0.1,
+    2.1
+   ],
+   "say": [
+    "thrilled, whispering loudly",
+    "cold, low"
+   ],
+   "move": null,
+   "move_who": null,
+   "move_at": null,
+   "card": null,
+   "slot": null,
+   "picture_at": 2.6,
+   "edit": null,
+   "look": "blue engraving",
+   "start": 15.0,
+   "end": 19.0,
+   "image_prompt": "Redraw the attached storyboard frame as a finished film still. Keep its layout, poses, camera angle and left-right positions. Take faces, clothes and weapons from the attached character sheets.\n\nLow angle on a slate rooftop beside a lit iron street lamp, at night. On the right stands Tamsin, a tall, narrow woman in her late forties with a pale angular face, ash-brown hair going grey in one thick plait coiled round her crown, an old burn scar on the left side of her jaw, a long, belted lamplighter's coat of candle-white waxed canvas, closed to the knee, whose hem is cut into long strips burnt black at the tips, rolled sleeves, forearms black with lamp soot, a chest strap of small glass bulbs (glowing softly), and one black steel lamplighter's pole, taller than she is, topped by a small iron cage holding a blue-white flame, with a short white-hot steel hook just below it. She is tall and still and looks down to the left with narrowed eyes, her coat strips streaming in the wind. On the left Pip, a skinny, freckled young apprentice with ginger hair, round wire spectacles, a dull, dented brass fire helmet far too large, a cream shirt, a dark blue apron and a fat brown sketchbook, leans over the edge of the roof and points down, delighted. The lamp between them is the only light and puts a blue-white edge on both.\n\nStyle: hand-drawn 2D anime film frame in a copperplate-engraving look: thin precise ink lines, dense cross-hatching in the shadows, indigo, slate and silver, cold blue-white lamplight, strong silhouettes. Vertical 9:16, one single picture, no panel borders, no captions, no watermark.",
+   "gen": 4,
+   "rest": "the view straight down into the dark street",
+   "shot_prompt": "Start exactly on the start frame and carry on from there. Whatever it already shows has already happened: do not repeat it or undo it. The apprentice points down, delighted. The captain does not move, only her coat strips blow. Then she steps sideways into the lamp beside her: it flares white, goes dark, and she is gone. The apprentice stands alone in the dark. Camera: low angle on the two of them, locked. Pip says, thrilled, whispering loudly: \"He's walking through the dark!\" Tamsin says, cold, low: \"Only giants can.\" Sound: coat strips snapping in the wind, then one glass chime and darkness. No music. Full speed, no slow motion. Keep faces, clothes, weapons, left-right positions and the drawing style exactly as in the start frame. Add no text, captions or extra people."
+  },
+  {
+   "n": 7,
+   "clip": 2,
+   "d": 3.0,
+   "name": "Asking a statue",
+   "style": "NIGHT",
+   "refs": [
+    "wherry",
+    "tamsin",
+    "weapons"
+   ],
+   "beats": [
+    [
+     0,
+     "Wherry politely asks a stone statue for directions. A borrowed street-lamp head is roped to the oar on his back."
+    ],
+    [
+     1.6,
+     "Behind his ear the dark lamp glass turns white."
+    ],
+    [
+     2.2,
+     "A soot-black hand presses against it from the inside."
+    ]
+   ],
+   "camera": "Two-shot of man and statue, slow creep toward the lamp glass",
+   "sound": "Polite small talk, then one rising glass note",
+   "motion": "The stone statue is at the far left edge. He is in the middle, facing left toward it, the lamp head on his back on the right. He holds the map out to the statue and waits politely for an answer. Behind his ear the lamp glass slowly turns white, and a black hand presses against it from the inside. He does not notice.",
+   "line": [
+    [
+     "Wherry",
+     "Excuse me. Is this Port Sunday?"
+    ]
+   ],
+   "line_at": [
+    0.15
+   ],
+   "say": [
+    "polite, friendly"
+   ],
+   "move": null,
+   "move_who": null,
+   "move_at": null,
+   "card": null,
+   "slot": null,
+   "picture_at": 2.45,
+   "edit": null,
+   "look": "blue engraving",
+   "start": 19.0,
+   "end": 22.0,
+   "image_prompt": "Redraw the attached storyboard frame as a finished film still. Keep its layout, poses, camera angle and left-right positions. Take faces, clothes and weapons from the attached character sheets.\n\nSmall moonless city square at night. On the far left stands a weathered stone statue of a robed scholar. Next to it Wherry, a broad, sun-browned ferryman of about thirty with heavy sleepy eyelids, a short dark beard, black hair in a rough knot held by a wooden peg, a bulky marigold life-vest made of stitched cork blocks over a cream shirt, brick-red trousers rolled to the shin, cream rope wound round his waist and forearms, a brass ferry token on a cord round his neck, bare feet, and one dark wooden rowing oar, taller than he is, with a wide flat blade and a cream-painted tip stands upright, turns his head politely toward the statue and holds out his paper map to it with both hands. Its cover shows a black sailing boat with red sails and the words PORT SUNDAY. The head of an iron street lamp is roped to the blade of the oar on his back, so it hangs right behind his ear on the right side of the frame. Its glass glows blinding white and a soot-black hand is pressed against it from the inside. Comedy in front, menace behind.\n\nStyle: hand-drawn 2D anime film frame in a copperplate-engraving look: thin precise ink lines, dense cross-hatching in the shadows, indigo, slate and silver, cold blue-white lamplight, strong silhouettes. Vertical 9:16, one single picture, no panel borders, no captions, no watermark.",
+   "gen": 3,
+   "rest": null,
+   "shot_prompt": "Start exactly on the start frame and carry on from there. Whatever it already shows has already happened: do not repeat it or undo it. The stone statue is at the far left edge. He is in the middle, facing left toward it, the lamp head on his back on the right. He holds the map out to the statue and waits politely for an answer. Behind his ear the lamp glass is already blazing white and the black hand presses harder against it from the inside. He does not notice. Camera: two-shot of man and statue, slow creep toward the lamp glass. Wherry says, polite, friendly: \"Excuse me. Is this Port Sunday?\" Sound: a quiet square at night, then one rising glass note. No music. Full speed, no slow motion. Keep faces, clothes, weapons, left-right positions and the drawing style exactly as in the start frame. Add no text, captions or extra people."
+  },
+  {
+   "n": 8,
+   "clip": 2,
+   "d": 2.0,
+   "name": "First contact",
+   "style": "SPLIT",
+   "refs": [
+    "wherry",
+    "tamsin",
+    "weapons"
+   ],
+   "beats": [
+    [
+     0,
+     "The glass bursts. Tamsin comes out of the lamp to the waist, hook first."
+    ],
+    [
+     0.3,
+     "The flat of the oar is in the way. He is still facing the statue. Only his eyes have moved."
+    ],
+    [
+     0.35,
+     "The picture tears in two: his half is print, her half is engraving."
+    ]
+   ],
+   "camera": "Locked, one hard shake on contact",
+   "sound": "Glass burst, hot steel on wood, a ring that keeps ringing",
+   "motion": "The instant of contact. Glass shards fly outward, a ring of force spreads, her coat strips whip forward. He only moves his eyes. The left half stays orange print and the right half stays blue engraving.",
+   "line": [],
+   "line_at": [],
+   "say": [],
+   "move": "Wick-step",
+   "move_who": "Tamsin",
+   "move_at": 0.55,
+   "card": null,
+   "slot": "a jagged, crackling tear that runs through the point where the two weapons meet",
+   "picture_at": 0.6,
+   "edit": "Freeze three frames on the contact, then let it run.",
+   "look": "left half orange print, right half blue engraving",
+   "start": 22.0,
+   "end": 24.0,
+   "image_prompt": "Redraw the attached storyboard frame as a finished film still. Keep its layout, poses, camera angle and left-right positions. Take faces, clothes and weapons from the attached character sheets.\n\nThe first strike of the duel, frozen at the instant of contact. On the right Tamsin, a tall, narrow woman in her late forties with a pale angular face, ash-brown hair going grey in one thick plait coiled round her crown, an old burn scar on the left side of her jaw, a long, belted lamplighter's coat of candle-white waxed canvas, closed to the knee, whose hem is cut into long strips burnt black at the tips, rolled sleeves, forearms black with lamp soot, a chest strap of small glass bulbs (glowing softly), and one black steel lamplighter's pole, taller than she is, topped by a small iron cage holding a blue-white flame, with a short white-hot steel hook just below it, bursts to the waist out of the broken glass of a street lamp, pole thrust forward, the white-hot hook stopped a hand's width from Wherry's neck. On the left Wherry, a broad, sun-browned ferryman of about thirty with heavy sleepy eyelids, a short dark beard, black hair in a rough knot held by a wooden peg, a bulky marigold life-vest made of stitched cork blocks over a cream shirt, brick-red trousers rolled to the shin, cream rope wound round his waist and forearms, a brass ferry token on a cord round his neck, bare feet, and one dark wooden rowing oar, taller than he is, with a wide flat blade and a cream-painted tip. At the far left edge stands the stone statue he was talking to, now a flat black shape, and he still holds his paper map in front of his chest. The flat of his oar is in the way and he has only moved his eyes. A ring-shaped shockwave bursts out from the point where hook and oar meet, broken glass hanging in the air.\n\nStyle: hand-drawn 2D anime film frame, one continuous scene in two looks that meet along a jagged, crackling tear that runs through the point where the two weapons meet. Wherry's side, on the left: linocut print, thick black brush contours, flat marigold, vermilion and cream, paper grain. Tamsin's side, on the right: copperplate engraving, thin ink lines, cross-hatching, indigo and silver, blue-white light. Vertical 9:16, one single picture, no panel borders, no captions, no watermark.",
+   "gen": 3,
+   "rest": null,
+   "shot_prompt": "Start exactly on the start frame and carry on from there. Whatever it already shows has already happened: do not repeat it or undo it. The instant of contact. Glass shards fly outward, a ring of force spreads, her coat strips whip forward. He does not move, only his eyes stay on her. The left half stays orange print and the right half stays blue engraving. Camera: locked, one hard shake on contact. Sound: glass burst, hot steel on wood, a ring that keeps ringing. No music. Full speed, no slow motion. Keep faces, clothes, weapons, left-right positions and the drawing style exactly as in the start frame. Add no text, captions or extra people."
+  },
+  {
+   "n": 9,
+   "clip": 2,
+   "d": 3.0,
+   "name": "Lost",
+   "style": "SPLIT",
+   "refs": [
+    "wherry",
+    "tamsin",
+    "weapons"
+   ],
+   "beats": [
+    [
+     0,
+     "She strains with both hands. He holds her off with one."
+    ],
+    [
+     1.4,
+     "Half a second of steam and creaking wood."
+    ],
+    [
+     1.9,
+     "He thinks about it, and shows her the map."
+    ]
+   ],
+   "camera": "Tight two-shot, very slow push in",
+   "sound": "Hot steel hissing on wet wood, stone cracking under bare feet",
+   "motion": "She pushes with both arms until they shake. He does not move. Steam rises from the crossed weapons. He thinks for a moment, then lifts his map into the picture and shows it to her.",
+   "line": [
+    [
+     "Tamsin",
+     "What are you?"
+    ],
+    [
+     "Wherry",
+     "Lost."
+    ]
+   ],
+   "line_at": [
+    0.2,
+    1.95
+   ],
+   "say": [
+    "through clenched teeth",
+    "honest, a little sad"
+   ],
+   "move": null,
+   "move_who": null,
+   "move_at": null,
+   "card": null,
+   "slot": "a thin jagged tear that runs straight up between their faces",
+   "picture_at": 2.3,
+   "edit": null,
+   "look": "left half orange print, right half blue engraving",
+   "start": 24.0,
+   "end": 27.0,
+   "image_prompt": "Redraw the attached storyboard frame as a finished film still. Keep its layout, poses, camera angle and left-right positions. Take faces, clothes and weapons from the attached character sheets.\n\nTight two-shot, faces close together over crossed weapons. On the right Tamsin, a woman in her late forties with a pale angular face, ash-brown hair going grey in one thick plait coiled round her crown, an old burn scar on the left side of her jaw and the high collar of a candle-white waxed canvas coat. She clenches her teeth and pushes with both soot-black hands. On the left Wherry, a broad, sun-browned man of about thirty with heavy sleepy eyelids, a short dark beard, black hair in a rough knot held by a wooden peg, and a bulky marigold life-vest made of stitched cork blocks. He holds her off with one hand on his oar and no effort at all, and with the other hand shows her his paper map, polite and a little hopeful. Its cover shows a black sailing boat with red sails and the words PORT SUNDAY. Steam curls up where her white-hot hook touches the oar.\n\nStyle: hand-drawn 2D anime film frame, one continuous scene in two looks that meet along a thin jagged tear that runs straight up between their faces. Wherry's side, on the left: linocut print, thick black brush contours, flat marigold, vermilion and cream, paper grain. Tamsin's side, on the right: copperplate engraving, thin ink lines, cross-hatching, indigo and silver, blue-white light. Vertical 9:16, one single picture, no panel borders, no captions, no watermark.",
+   "gen": 3,
+   "rest": null,
+   "shot_prompt": "Start exactly on the start frame and carry on from there. Whatever it already shows has already happened: do not repeat it or undo it. She pushes with both arms until they shake. He does not move. Steam rises from the crossed weapons. He thinks for a moment, then tilts the map he is holding toward her. Camera: tight two-shot, very slow push in. Tamsin says, through clenched teeth: \"What are you?\" Wherry says, honest, a little sad: \"Lost.\" Sound: hot steel hissing on wet wood, stone cracking under bare feet. No music. Full speed, no slow motion. Keep faces, clothes, weapons, left-right positions and the drawing style exactly as in the start frame. Add no text, captions or extra people."
+  },
+  {
+   "n": 10,
+   "clip": 2,
+   "d": 3.0,
+   "name": "The only map",
+   "style": "PRINT",
+   "refs": [
+    "wherry"
+   ],
+   "beats": [
+    [
+     0,
+     "The map fills the frame. A thin glowing line runs down it, exactly between PORT and SUNDAY."
+    ],
+    [
+     0.5,
+     "The two halves sag apart like warm wax and slide out of the picture."
+    ],
+    [
+     0.9,
+     "Behind them his eyes are open. All the way. For the first time."
+    ]
+   ],
+   "camera": "The map drops like a curtain, then a slow push in on his eyes",
+   "sound": "A hiss, paper slumping, then rope pulling tight and one low drum",
+   "motion": "A glowing line melts down the middle of the map. The two halves sag and slide out of the frame like a falling curtain. Behind them his eyes are wide open, staring straight at us. He does not blink.",
+   "line": [
+    [
+     "Wherry",
+     "That was my only map."
+    ]
+   ],
+   "line_at": [
+    0.95
+   ],
+   "say": [
+    "quiet, no joke in it"
+   ],
+   "move": "Melt",
+   "move_who": "Tamsin",
+   "move_at": 0.05,
+   "card": null,
+   "slot": null,
+   "picture_at": 1.2,
+   "edit": null,
+   "look": "orange linocut print",
+   "start": 27.0,
+   "end": 30.0,
+   "image_prompt": "Redraw the attached storyboard frame as a finished film still. Keep its layout, poses, camera angle and left-right positions. Take faces, clothes and weapons from the attached character sheets.\n\nExtreme close-up of the eyes and brow of Wherry, a broad, sun-browned man of about thirty with wide-open, sharp brown eyes, a short dark beard, black hair in a rough knot held by a wooden peg, and a bulky marigold life-vest made of stitched cork blocks. His eyes are wide open for the first time, pupils razor sharp, hard marigold light from below. Low in the frame the two halves of his paper map sag apart like warm wax, the cut edges soft and glowing, one half reading PORT and the other SUNDAY. The rope round his raised fist is pulled tight and its strands are snapping one by one.\n\nStyle: hand-drawn 2D anime film frame in a bold linocut-print look: thick black brush contours, flat inks in marigold, vermilion and cream, slightly misregistered colour, paper grain, any sun rays in two shades of marigold, huge simple shapes, the picture running off every edge. Vertical 9:16, one single picture, no panel borders, no captions, no watermark.",
+   "gen": 3,
+   "rest": null,
+   "shot_prompt": "Start exactly on the start frame and carry on from there. Whatever it already shows has already happened: do not repeat it or undo it. The map has already melted in two down the middle, its cut edges glowing. The two halves sag and slide out of the bottom of the frame. Behind them his eyes are wide open, staring straight at us. He does not blink. Camera: slow push in on his eyes. Wherry says, quiet, no joke in it: \"That was my only map.\" Sound: a hiss, paper slumping, then rope pulling tight and one low drum. No music. Full speed, no slow motion. Keep faces, clothes, weapons, left-right positions and the drawing style exactly as in the start frame. Add no text, captions or extra people."
+  },
+  {
+   "n": 11,
+   "clip": 3,
+   "d": 2.5,
+   "name": "The street goes out",
+   "style": "PRINT",
+   "refs": [
+    "wherry",
+    "weapons"
+   ],
+   "beats": [
+    [
+     0,
+     "He drives the oar into the road with both arms."
+    ],
+    [
+     0.35,
+     "The whole street lifts in one long ripple, like a rug being shaken out. Carts, stalls and lamp posts fly off it and their lamps go out one by one."
+    ],
+    [
+     1.7,
+     "Three lamps are still lit, high in the air. One flashes white."
+    ]
+   ],
+   "camera": "Low, just behind his shoulder, the street rolls away from us",
+   "sound": "Deep wood hit, one huge snap like a carpet, then thousands of stones landing",
+   "motion": "He slams the oar into the ground. The whole street lifts in one long ripple and rolls away from the camera like a rug being shaken out. Carts, stalls and lamp posts fly off it. Three lit lamps tumble high in the air and one flashes white.",
+   "line": [],
+   "line_at": [],
+   "say": [],
+   "move": "Low Tide",
+   "move_who": "Wherry",
+   "move_at": 0.35,
+   "card": null,
+   "slot": null,
+   "picture_at": 1.25,
+   "edit": null,
+   "look": "orange linocut print",
+   "start": 30.0,
+   "end": 32.5,
+   "image_prompt": "Redraw the attached storyboard frame as a finished film still. Keep its layout, poses, camera angle and left-right positions. Take faces, clothes and weapons from the attached character sheets.\n\nWherry, a broad, sun-browned ferryman of about thirty with wide-open, sharp brown eyes, a short dark beard, black hair in a rough knot held by a wooden peg, a bulky marigold life-vest made of stitched cork blocks over a cream shirt, brick-red trousers rolled to the shin, cream rope wound round his waist and forearms, a brass ferry token on a cord round his neck, bare feet, and one dark wooden rowing oar, taller than he is, with a wide flat blade and a cream-painted tip, huge in the left foreground, seen from low behind his shoulder, drives the blade of his oar down into the street with both arms. The whole cobbled street lifts away from him in one long, low, square-edged ripple, like a heavy rug being shaken out, all dry stone and dust, flinging carts, market stalls and iron lamp posts off its back. High in the air three street lamps are still lit, and one of them is flashing white.\n\nStyle: hand-drawn 2D anime film frame in a bold linocut-print look: thick black brush contours, flat inks in marigold, vermilion and cream, slightly misregistered colour, paper grain, any sun rays in two shades of marigold, huge simple shapes, the picture running off every edge. Vertical 9:16, one single picture, no panel borders, no captions, no watermark.",
+   "gen": 3,
+   "rest": null,
+   "shot_prompt": "Start exactly on the start frame and carry on from there. Whatever it already shows has already happened: do not repeat it or undo it. The oar is already in the ground. The street keeps lifting in one long ripple and rolls away from the camera like a rug being shaken out. Carts, stalls and lamp posts fly off it. Three lit lamps tumble high in the air and one flashes white. Camera: low, just behind his shoulder, the street rolls away from us. Sound: one huge snap like a carpet, then thousands of stones landing. No music. Full speed, no slow motion. Keep faces, clothes, weapons, left-right positions and the drawing style exactly as in the start frame. Add no text, captions or extra people."
+  },
+  {
+   "n": 12,
+   "clip": 3,
+   "d": 3.0,
+   "name": "Three at once",
+   "style": "NIGHT",
+   "refs": [
+    "tamsin",
+    "wherry",
+    "weapons"
+   ],
+   "beats": [
+    [
+     0.35,
+     "Left lamp: she is out, she swings, she is gone. A cart sags apart like wax."
+    ],
+    [
+     0.95,
+     "Top lamp: the signpost."
+    ],
+    [
+     1.55,
+     "Right lamp: two cork blocks drop off his vest."
+    ],
+    [
+     2.0,
+     "Every lamp she leaves goes dark. He looks down at the gap. Behind him, where no light is left, a thin gold ring opens."
+    ]
+   ],
+   "camera": "High angle, locked, the picture tips a little on the last cut",
+   "sound": "Three glass chimes, each followed by a hiss and a heavy slump",
+   "motion": "He leans just out of the way, three times. Each time the captain flashes out of a different lamp, swings once and is gone, and that lamp goes dark. A cart, a barrel and a signpost sag apart like melting wax. Two cork blocks drop off his vest and he looks down at the gap.",
+   "line": [],
+   "line_at": [],
+   "say": [],
+   "move": null,
+   "move_who": null,
+   "move_at": null,
+   "card": null,
+   "slot": null,
+   "picture_at": 1.75,
+   "edit": "If the model draws three women, make one take per lamp and cut them together.",
+   "look": "blue engraving",
+   "start": 32.5,
+   "end": 35.5,
+   "image_prompt": "Redraw the attached storyboard frame as a finished film still. Keep its layout, poses, camera angle and left-right positions. Take faces, clothes and weapons from the attached character sheets.\n\nHigh angle on a wrecked cobbled square at night. On the right Tamsin, a tall, narrow woman in her late forties with a pale angular face, ash-brown hair going grey in one thick plait coiled round her crown, an old burn scar on the left side of her jaw, a long, belted lamplighter's coat of candle-white waxed canvas, closed to the knee, whose hem is cut into long strips burnt black at the tips, rolled sleeves, forearms black with lamp soot, a chest strap of small glass bulbs (glowing softly), and one black steel lamplighter's pole, taller than she is, topped by a small iron cage holding a blue-white flame, with a short white-hot steel hook just below it, lands under a tumbling street lamp that is just going dark, pole swung all the way through, the white-hot hook leaving one thin bright arc in the air. On the left Wherry, a broad, sun-browned ferryman of about thirty with wide-open, sharp brown eyes, a short dark beard, black hair in a rough knot held by a wooden peg, a bulky marigold life-vest made of stitched cork blocks over a cream shirt, brick-red trousers rolled to the shin, cream rope wound round his waist and forearms, a brass ferry token on a cord round his neck, bare feet, and one dark wooden rowing oar, taller than he is, with a wide flat blade and a cream-painted tip. He has snapped back just far enough, one heel off the ground: two cork blocks are dropping off the right front of his vest. Behind them a cart, a barrel and a signpost have each been cut once and are sagging apart like melting candle wax, the cut edges glowing blue-white. In the darkest corner of the square hangs one thin pale-gold ring.\n\nStyle: hand-drawn 2D anime film frame in a copperplate-engraving look: thin precise ink lines, dense cross-hatching in the shadows, indigo, slate and silver, cold blue-white lamplight, strong silhouettes. Vertical 9:16, one single picture, no panel borders, no captions, no watermark.",
+   "gen": 3,
+   "rest": "her first two strikes",
+   "shot_prompt": "Start exactly on the start frame and carry on from there. Whatever it already shows has already happened: do not repeat it or undo it. She has just swung. The lamp above her goes dark and she vanishes in a blink of white light. The two cork blocks that are already in the air drop onto the stones and he looks down at the gap in his vest. A cart, a barrel and a signpost sag apart like melting wax. In the dark corner the thin gold ring slowly opens wider. Camera: high angle, locked. Sound: one glass chime, a hiss and a heavy slump. No music. Full speed, no slow motion. Keep faces, clothes, weapons, left-right positions and the drawing style exactly as in the start frame. Add no text, captions or extra people."
+  },
+  {
+   "n": 13,
+   "clip": 3,
+   "d": 3.5,
+   "name": "Up the tower",
+   "style": "SPLIT",
+   "refs": [
+    "wherry",
+    "tamsin",
+    "weapons",
+    "vigil"
+   ],
+   "beats": [
+    [
+     0,
+     "He goes up the clock tower the way he would pole a boat: oar down, push, glide. (Print)"
+    ],
+    [
+     1.2,
+     "She stabs down at him out of a wall lamp. (Engraving)"
+    ],
+    [
+     2.3,
+     "His next stroke knocks that lamp off the wall with her still in it. Far below, another district goes dark. (Both)"
+    ]
+   ],
+   "camera": "Three hard cuts, the first two looking up the wall, the last one looking straight down it at the city far below",
+   "sound": "Oar on stone, glass, oar on iron, each higher than the last",
+   "motion": "He runs up the wall, pushing off with his oar like a boatman. She stabs down at him out of a wall lamp. His next stroke knocks the lamp off the wall and throws her out into the air.",
+   "line": [],
+   "line_at": [],
+   "say": [],
+   "move": null,
+   "move_who": null,
+   "move_at": null,
+   "card": null,
+   "slot": "a jagged tear from the broken lamp down to the bottom of the frame",
+   "picture_at": 2.75,
+   "edit": null,
+   "look": "first orange print, then blue engraving, then both, split down the middle",
+   "start": 35.5,
+   "end": 39.0,
+   "image_prompt": "Redraw the attached storyboard frame as a finished film still. Keep its layout, poses, camera angle and left-right positions. Take faces, clothes and weapons from the attached character sheets.\n\nLooking straight down the face of a tall stone clock tower at night, extreme height and foreshortening. On the left Wherry, a broad, sun-browned ferryman of about thirty with wide-open, sharp brown eyes, a short dark beard, black hair in a rough knot held by a wooden peg, a bulky marigold life-vest made of stitched cork blocks (two blocks are missing from the right front) over a cream shirt, brick-red trousers rolled to the shin, cream rope wound round his waist and forearms, a brass ferry token on a cord round his neck, bare feet, and one dark wooden rowing oar, taller than he is, with a wide flat blade and a cream-painted tip, stands barefoot on the vertical wall and swings his oar like a boatman's pole, knocking an iron wall lamp clean off its bracket. On the right Tamsin, a tall, narrow woman in her late forties with a pale angular face, ash-brown hair going grey in one thick plait coiled round her crown, an old burn scar on the left side of her jaw, a long, belted lamplighter's coat of candle-white waxed canvas, closed to the knee, whose hem is cut into long strips burnt black at the tips, rolled sleeves, forearms black with lamp soot, a chest strap of small glass bulbs (glowing softly), and one black steel lamplighter's pole, taller than she is, topped by a small iron cage holding a blue-white flame, with a short white-hot steel hook just below it, is thrown out of its bursting light, coat strips flying, already turning her pole toward him. Far below them one whole district of the city has gone dark, and thin pale-gold rings are opening in it.\n\nStyle: hand-drawn 2D anime film frame, one continuous scene in two looks that meet along a jagged tear from the broken lamp down to the bottom of the frame. Wherry's side, on the left: linocut print, thick black brush contours, flat marigold, vermilion and cream, paper grain. Tamsin's side, on the right: copperplate engraving, thin ink lines, cross-hatching, indigo and silver, blue-white light. Vertical 9:16, one single picture, no panel borders, no captions, no watermark.",
+   "gen": 4,
+   "rest": "the run up the wall and the first stab",
+   "shot_prompt": "Start exactly on the start frame and carry on from there. Whatever it already shows has already happened: do not repeat it or undo it. He stands on the wall on the left at the end of his stroke. The lamp he has just knocked off falls away on the right and she is thrown out of it into the air, glass flying, turning her pole toward him. Far below, more of the city goes dark and thin gold rings open. Camera: looking straight down the wall at the city, no cuts. Sound: glass bursting, iron falling, wind. No music. Full speed, no slow motion. Keep faces, clothes, weapons, left-right positions and the drawing style exactly as in the start frame. Add no text, captions or extra people."
+  },
+  {
+   "n": 14,
+   "clip": 3,
+   "d": 2.0,
+   "name": "In front of the clock",
+   "style": "SPLIT",
+   "refs": [
+    "wherry",
+    "tamsin",
+    "vigil"
+   ],
+   "beats": [
+    [
+     0,
+     "Two solid black shapes rush at each other in front of the huge white clock."
+    ],
+    [
+     0.35,
+     "Contact. One held frame: oar and pole cross in an X, a sliver of white light between them."
+    ],
+    [
+     0.8,
+     "The clock is the biggest lamp in the city, and it goes out. A clean, round darkness grows from the crossing point until only a thin ring is left."
+    ]
+   ],
+   "camera": "Dead centre, locked",
+   "sound": "Every sound so far in one hit, then the clock stops",
+   "motion": "The two silhouettes hang in the air, oar and pole crossed in an X. Only rope ends and coat strips move. From the crossing point a clean, round darkness grows over the glowing clock face, until only a thin bright ring is left.",
+   "line": [],
+   "line_at": [],
+   "say": [],
+   "move": null,
+   "move_who": null,
+   "move_at": null,
+   "card": null,
+   "slot": "a straight vertical line through the centre of the dial",
+   "picture_at": 0.95,
+   "edit": null,
+   "look": "left half orange print, right half blue engraving",
+   "start": 39.0,
+   "end": 41.0,
+   "image_prompt": "Redraw the attached storyboard frame as a finished film still. Keep its layout, poses, camera angle and left-right positions. Take faces, clothes and weapons from the attached character sheets.\n\nTwo solid black silhouettes slam towards each other in mid-air, both leaning hard into the blow, in front of an enormous, round, glowing clock face that fills the frame: on the left a broad man with a top-knot, a bulky vest and a long oar, on the right a tall thin woman with a plaited crown, a coat cut into strips and a long pole. The oar and the pole cross in an X in the exact centre with a sliver of white light between them, and from that crossing point a clean, perfectly round black disc is growing over the clock face. The clock has plain strokes, no numerals and no hands. The left half of the dial is flat marigold print, the right half is silver engraving. Perfectly balanced, iconic poster image.\n\nStyle: hand-drawn 2D anime film frame, one continuous scene in two looks that meet along a straight vertical line through the centre of the dial. Wherry's side, on the left: linocut print, thick black brush contours, flat marigold, vermilion and cream, paper grain. Tamsin's side, on the right: copperplate engraving, thin ink lines, cross-hatching, indigo and silver, blue-white light. Vertical 9:16, one single picture, no panel borders, no captions, no watermark.",
+   "gen": 3,
+   "rest": null,
+   "shot_prompt": "Start exactly on the start frame and carry on from there. Whatever it already shows has already happened: do not repeat it or undo it. The two silhouettes hang in the air, oar and pole crossed in an X. Only rope ends and coat strips move. From the crossing point a clean, round darkness grows over the glowing clock face, until only a thin bright ring is left. Camera: dead centre, locked. Sound: one enormous hit of wood, iron and breaking glass together, then the ticking of the clock stops. No music. Full speed, no slow motion. Keep faces, clothes, weapons, left-right positions and the drawing style exactly as in the start frame. Add no text, captions or extra people."
+  },
+  {
+   "n": 15,
+   "clip": 3,
+   "d": 4.0,
+   "name": "The lamps",
+   "style": "NIGHT",
+   "refs": [
+    "tamsin",
+    "pip",
+    "vigil"
+   ],
+   "beats": [
+    [
+     0,
+     "Tamsin on the ledge under the dead clock. The bulbs on her chest burst one by one."
+    ],
+    [
+     0.8,
+     "The dark runs outward from the tower, row by row, down to the sea. She understands what they have done."
+    ],
+    [
+     3.0,
+     "Pip cups the last lit lamp in both hands while shutters slam."
+    ]
+   ],
+   "camera": "Slow push past her toward the dying city, then a close-up of two hands",
+   "sound": "Lamps popping out like falling dominoes, faster and faster, then one small flame",
+   "motion": "She stares down. Row after row of lamps goes out below her, faster and faster, from the tower down to the sea. The glass bulbs on her chest strap burst one by one. Then a close-up: the apprentice cups one last tiny lamp in both hands.",
+   "line": [
+    [
+     "Tamsin",
+     "The lamps."
+    ]
+   ],
+   "line_at": [
+    1.5
+   ],
+   "say": [
+    "barely a whisper"
+   ],
+   "move": null,
+   "move_who": null,
+   "move_at": null,
+   "card": null,
+   "slot": null,
+   "picture_at": 1.6,
+   "edit": null,
+   "look": "blue engraving",
+   "start": 41.0,
+   "end": 45.0,
+   "image_prompt": "Redraw the attached storyboard frame as a finished film still. Keep its layout, poses, camera angle and left-right positions. Take faces, clothes and weapons from the attached character sheets.\n\nOn the right Tamsin, a tall, narrow woman in her late forties with a pale angular face, ash-brown hair going grey in one thick plait coiled round her crown, an old burn scar on the left side of her jaw, a long, belted lamplighter's coat of candle-white waxed canvas, closed to the knee, whose hem is cut into long strips burnt black at the tips, rolled sleeves, forearms black with lamp soot, a chest strap of small glass bulbs (bursting one by one), and one black steel lamplighter's pole, taller than she is, topped by a small iron cage holding a blue-white flame, with a short white-hot steel hook just below it, stands on the narrow ledge under a huge dead clock face, one hand spread against the dead clock face behind her, and stares down at the city on the left in horror. Below her Vigil, a steep stone city stacked up a sea rock under a moonless, almost black night sky, with thousands of blue-white street lamps on black iron posts, narrow stairs, arched bridges and slate roofs. The only clock tower is the one she stands on. Half of the city is already pitch black: the darkness is spreading outward from the tower, row of lamps after row of lamps, toward the sea.\n\nStyle: hand-drawn 2D anime film frame in a copperplate-engraving look: thin precise ink lines, dense cross-hatching in the shadows, indigo, slate and silver, cold blue-white lamplight, strong silhouettes. Vertical 9:16, one single picture, no panel borders, no captions, no watermark.",
+   "gen": 4,
+   "rest": "the close-up of Pip's hands around the last lamp",
+   "shot_prompt": "Start exactly on the start frame and carry on from there. Whatever it already shows has already happened: do not repeat it or undo it. She stares down. Row after row of lamps goes out below her, faster and faster, from the tower down to the sea. The last glass bulbs on her chest strap burst one by one. Camera: slow push past her toward the dying city. Tamsin says, barely a whisper: \"The lamps.\" Sound: lamps popping out like falling dominoes, faster and faster. No music. Full speed, no slow motion. Keep faces, clothes, weapons, left-right positions and the drawing style exactly as in the start frame. Add no text, captions or extra people."
+  },
+  {
+   "n": 16,
+   "clip": 4,
+   "d": 3.5,
+   "name": "Rings in the dark",
+   "style": "BLACKOUT",
+   "refs": [
+    "wherry",
+    "tamsin",
+    "unlit"
+   ],
+   "beats": [
+    [
+     0,
+     "The square below the tower. One flame. The two of them still face each other, weapons half raised. One gold ring opens above them, and both look up."
+    ],
+    [
+     1.0,
+     "The flame shrinks to half. Four rings. They step back to back."
+    ],
+    [
+     2.4,
+     "An ember. Dozens."
+    ]
+   ],
+   "camera": "Low wide, locked, nothing hurries but the rings",
+   "sound": "Breathing. One low hum is added for every ring",
+   "motion": "The two of them slowly step back to back. The small flame shrinks. As it gets darker, thin gold rings open one after another in the black sky above them, until there are dozens.",
+   "line": [],
+   "line_at": [],
+   "say": [],
+   "move": null,
+   "move_who": null,
+   "move_at": null,
+   "card": null,
+   "slot": "one small blue-white flame and the thin pale-gold rings",
+   "picture_at": 2.2,
+   "edit": null,
+   "look": "almost black, thin engraved edges",
+   "start": 45.0,
+   "end": 48.5,
+   "image_prompt": "Redraw the attached storyboard frame as a finished film still. Keep its layout, poses, camera angle and left-right positions. Take faces, clothes and weapons from the attached character sheets.\n\nA city square at night, almost totally black. Low in the frame two people stand close together and look up: on the left, nearer to us and half turned away, Wherry, a broad, sun-browned ferryman of about thirty with wide-open, sharp brown eyes, a short dark beard, black hair in a rough knot held by a wooden peg, a bulky marigold life-vest made of stitched cork blocks (two blocks are missing from the right front) over a cream shirt, brick-red trousers rolled to the shin, cream rope wound round his waist and forearms, a brass ferry token on a cord round his neck, bare feet, and one dark wooden rowing oar, taller than he is, with a wide flat blade and a cream-painted tip, on the right Tamsin, a tall, narrow woman in her late forties with a pale angular face, ash-brown hair going grey in one thick plait coiled round her crown, an old burn scar on the left side of her jaw, a long, belted lamplighter's coat of candle-white waxed canvas, closed to the knee, whose hem is cut into long strips burnt black at the tips, rolled sleeves, forearms black with lamp soot, a chest strap of small glass bulbs (all broken and dark), and one black steel lamplighter's pole, taller than she is, topped by a small iron cage holding a small, shrinking blue-white flame, with a short dark steel hook just below it. Above them, in pure darkness, hang dozens of thin pale-gold rings, different sizes, at different heights, like a sky full of eclipses looking down. Quiet dread.\n\nStyle: hand-drawn 2D anime film frame, almost completely black. The only light is one small blue-white flame and the thin pale-gold rings. Edges are picked out in thin engraved lines and everything else is lost in darkness. Vertical 9:16, one single picture, no panel borders, no captions, no watermark.",
+   "gen": 4,
+   "rest": null,
+   "shot_prompt": "Start exactly on the start frame and carry on from there. Whatever it already shows has already happened: do not repeat it or undo it. The two of them are already back to back and keep looking up. They press half a step closer together. The small flame shrinks to an ember. As it gets darker, still more thin gold rings open one after another in the black sky above them. Camera: low wide, locked, nothing hurries but the rings. Sound: breathing. One low hum is added for every ring. No music. Full speed, no slow motion. Keep faces, clothes, weapons, left-right positions and the drawing style exactly as in the start frame. Add no text, captions or extra people."
+  },
+  {
+   "n": 17,
+   "clip": 4,
+   "d": 3.0,
+   "name": "Out of nowhere",
+   "style": "BLACKOUT",
+   "refs": [
+    "unlit",
+    "tamsin",
+    "wherry"
+   ],
+   "beats": [
+    [
+     0,
+     "The same picture, one frame later. Every ring is a face."
+    ],
+    [
+     0.7,
+     "An arm crosses the frame from left to right and takes Tamsin with it."
+    ],
+    [
+     1.4,
+     "On the far right a stone bridge bursts."
+    ],
+    [
+     2.1,
+     "The nearest giant has a healed crack up its chest. It is the one he already broke."
+    ]
+   ],
+   "camera": "The same locked wide, shoved sideways by the arm",
+   "sound": "No warning, full volume on the first frame",
+   "motion": "Giants are suddenly standing everywhere. One arm sweeps through the picture from left to right, hits the woman and throws her out of the right side of the frame. A stone bridge on the right bursts. The man on the left is thrown back half a step and reaches after her, too late.",
+   "line": [],
+   "line_at": [],
+   "say": [],
+   "move": null,
+   "move_who": null,
+   "move_at": null,
+   "card": null,
+   "slot": "the pale-gold rings of the giants' faces and one streak of blue-white flame",
+   "picture_at": 1.48,
+   "edit": null,
+   "look": "almost black, thin engraved edges",
+   "start": 48.5,
+   "end": 51.5,
+   "image_prompt": "Redraw the attached storyboard frame as a finished film still. Keep its layout, poses, camera angle and left-right positions. Take faces, clothes and weapons from the attached character sheets.\n\nA city square at night, almost totally black. Every thin gold ring in the dark is the edge of a giant's face. Giants crowd shoulder to shoulder between the houses on every side: the Unlit, each one a giant six storeys tall and made of solid darkness: broken black slate plates, sloped mountain shoulders, very long heavy arms, a few dead street lamps it has swallowed stuck between the plates, and for a face a perfectly black round disc edged by a thin pale-gold ring of light, like a total eclipse. The nearest has a healed, jagged scar running up its chest. One enormous arm with a closed stone fist has just swept across the frame from left to right and struck Tamsin, a tall woman in a candle-white coat cut into strips. She is flying to the right, the flame on her long black pole pulled into a blue-white streak, toward an arched stone bridge that is bursting apart. On the left a broad man in a marigold cork vest with two blocks missing from the right front lunges after her, one hand stretched out, mouth open.\n\nStyle: hand-drawn 2D anime film frame, almost completely black. The only light is the pale-gold rings of the giants' faces and one streak of blue-white flame. Edges are picked out in thin engraved lines and everything else is lost in darkness. Vertical 9:16, one single picture, no panel borders, no captions, no watermark.",
+   "gen": 3,
+   "rest": null,
+   "shot_prompt": "Start exactly on the start frame and carry on from there. Whatever it already shows has already happened: do not repeat it or undo it. One giant arm has just hit the woman and she flies out of the right side of the frame, her flame pulled into a streak. The stone bridge on the right bursts apart and dust rolls. The man on the left stumbles half a step and reaches after her, too late. The giants do not move. Camera: locked wide. Sound: stone bursting, then dust and falling rubble. No music. Full speed, no slow motion. Keep faces, clothes, weapons, left-right positions and the drawing style exactly as in the start frame. Add no text, captions or extra people."
+  },
+  {
+   "n": 18,
+   "clip": 4,
+   "d": 3.5,
+   "name": "Ballast",
+   "style": "BLACKOUT",
+   "refs": [
+    "wherry",
+    "tamsin",
+    "unlit",
+    "weapons"
+   ],
+   "beats": [
+    [
+     0,
+     "A fist the size of a house comes down on her and stops. Wherry is under it, the oar across his shoulders like a yoke, sunk to the shins in stone."
+    ],
+    [
+     0.7,
+     "A star-shaped crack opens in the fist. Slate slides over it and it closes again by itself. Tamsin sees it."
+    ],
+    [
+     2.9,
+     "He tips the fist off to the left. Dust fills the frame."
+    ]
+   ],
+   "camera": "Low, over her shoulder",
+   "sound": "Stone groaning under the whole line",
+   "motion": "The fist presses down and he sinks another hand's width into the stone without changing his face. A star-shaped crack opens in the fist and slowly closes again. The woman on the ground watches it. Then he tips the fist off to the left and dust rolls over the picture.",
+   "line": [
+    [
+     "Wherry",
+     "So. Not Port Sunday."
+    ]
+   ],
+   "line_at": [
+    1.92
+   ],
+   "say": [
+    "deadpan, slightly out of breath"
+   ],
+   "move": "Ballast",
+   "move_who": "Wherry",
+   "move_at": 0.15,
+   "card": null,
+   "slot": "the blazing star-shaped crack in the fist, the pale-gold ring above, one marigold edge along Wherry and one dull blue ember",
+   "picture_at": 0.95,
+   "edit": null,
+   "look": "almost black, thin engraved edges",
+   "start": 51.5,
+   "end": 55.0,
+   "image_prompt": "Redraw the attached storyboard frame as a finished film still. Keep its layout, poses, camera angle and left-right positions. Take faces, clothes and weapons from the attached character sheets.\n\nLow angle past a fallen woman in the lower right. In the middle Wherry, a broad, sun-browned ferryman of about thirty with wide-open, sharp brown eyes, a short dark beard, black hair in a rough knot held by a wooden peg, a bulky marigold life-vest made of stitched cork blocks (two blocks are missing from the right front) over a cream shirt, brick-red trousers rolled to the shin, cream rope wound round his waist and forearms, a brass ferry token on a cord round his neck, bare feet, and one dark wooden rowing oar, taller than he is, with a wide flat blade and a cream-painted tip. He carries a colossal black slate fist, resting on the shaft of his oar, which lies across his shoulders like a yoke. His knees are bent, his bare feet have sunk to the shins into cracked stone, his face is completely deadpan. A star-shaped crack glows in the fist above the oar. Lower right, Tamsin, a tall, narrow woman in her late forties with a pale angular face, ash-brown hair going grey in one thick plait coiled round her crown, an old burn scar on the left side of her jaw, a long, belted lamplighter's coat of candle-white waxed canvas, closed to the knee, whose hem is cut into long strips burnt black at the tips, rolled sleeves, forearms black with lamp soot, a chest strap of small glass bulbs (all broken and dark), and one black steel lamplighter's pole, taller than she is, topped by a small iron cage holding one dull blue ember, with a short dark steel hook just below it, lies in the rubble and looks up, astonished, not at him but at the crack.\n\nStyle: hand-drawn 2D anime film frame, almost completely black. The only light is the blazing star-shaped crack in the fist, the pale-gold ring above, one marigold edge along Wherry and one dull blue ember. Edges are picked out in thin engraved lines and everything else is lost in darkness. Vertical 9:16, one single picture, no panel borders, no captions, no watermark.",
+   "gen": 4,
+   "rest": null,
+   "shot_prompt": "Start exactly on the start frame and carry on from there. Whatever it already shows has already happened: do not repeat it or undo it. The fist presses down and he sinks another hand's width into the stone without changing his face. The star-shaped crack in the fist slowly closes. The woman on the ground watches it. Then he tips the fist off to the left and dust rolls over the picture. Camera: low, over her shoulder. Wherry says, deadpan, slightly out of breath: \"So. Not Port Sunday.\" Sound: stone groaning under the whole line. No music. Full speed, no slow motion. Keep faces, clothes, weapons, left-right positions and the drawing style exactly as in the start frame. Add no text, captions or extra people."
+  },
+  {
+   "n": 19,
+   "clip": 4,
+   "d": 5.0,
+   "name": "Back to back",
+   "style": "SPLIT",
+   "refs": [
+    "wherry",
+    "tamsin",
+    "unlit",
+    "weapons"
+   ],
+   "beats": [
+    [
+     0,
+     "The dust clears. They are already back to back. She strikes her flame and it roars up."
+    ],
+    [
+     0.8,
+     "The line between the two art styles runs dead straight between them. For the first time it holds."
+    ],
+    [
+     2.6,
+     "Three giants lean in from the top of the frame."
+    ]
+   ],
+   "camera": "Slow, straight push in",
+   "sound": "The flame lights, and both musical themes play together for the first time",
+   "motion": "Her flame roars up and her coat strips lift. He shifts his grip on the oar. Three giants lean in from above. The two drawing styles stay on their own sides of the straight line between the two fighters.",
+   "line": [
+    [
+     "Tamsin",
+     "You crack them. I burn them."
+    ],
+    [
+     "Wherry",
+     "For a new map."
+    ]
+   ],
+   "line_at": [
+    0.85,
+    3.3
+   ],
+   "say": [
+    "an order",
+    "a deal"
+   ],
+   "move": null,
+   "move_who": null,
+   "move_at": null,
+   "card": null,
+   "slot": "one clean, straight vertical line exactly between their backs",
+   "picture_at": 3.0,
+   "edit": null,
+   "look": "left half orange print, right half blue engraving",
+   "start": 55.0,
+   "end": 60.0,
+   "image_prompt": "Redraw the attached storyboard frame as a finished film still. Keep its layout, poses, camera angle and left-right positions. Take faces, clothes and weapons from the attached character sheets.\n\nBack-to-back hero pose in the middle of a ruined square, both facing outward. On the left Wherry, a broad, sun-browned ferryman of about thirty with wide-open, sharp brown eyes, a short dark beard, black hair in a rough knot held by a wooden peg, a bulky marigold life-vest made of stitched cork blocks (two blocks are missing from the right front) over a cream shirt, brick-red trousers rolled to the shin, cream rope wound round his waist and forearms, a brass ferry token on a cord round his neck, bare feet, and one dark wooden rowing oar, taller than he is, with a wide flat blade and a cream-painted tip, the oar held low and ready. On the right Tamsin, a tall, narrow woman in her late forties with a pale angular face, ash-brown hair going grey in one thick plait coiled round her crown, an old burn scar on the left side of her jaw, a long, belted lamplighter's coat of candle-white waxed canvas, closed to the knee, whose hem is cut into long strips burnt black at the tips, rolled sleeves, forearms black with lamp soot, a chest strap of small glass bulbs (all broken and dark), and one black steel lamplighter's pole, taller than she is, topped by a small iron cage blazing with a tall blue-white flame, with a short white-hot steel hook just below it, raised high so it lights her from above. Three giants lean in over them from the top of the frame: the Unlit, each one a giant six storeys tall and made of solid darkness: broken black slate plates, sloped mountain shoulders, very long heavy arms, a few dead street lamps it has swallowed stuck between the plates, and for a face a perfectly black round disc edged by a thin pale-gold ring of light, like a total eclipse. Rubble hangs in the air. Epic, balanced, iconic.\n\nStyle: hand-drawn 2D anime film frame, one continuous scene in two looks that meet along one clean, straight vertical line exactly between their backs. Wherry's side, on the left: linocut print, thick black brush contours, flat marigold, vermilion and cream, paper grain. Tamsin's side, on the right: copperplate engraving, thin ink lines, cross-hatching, indigo and silver, blue-white light. Vertical 9:16, one single picture, no panel borders, no captions, no watermark.",
+   "gen": 5,
+   "rest": null,
+   "shot_prompt": "Start exactly on the start frame and carry on from there. Whatever it already shows has already happened: do not repeat it or undo it. Her flame keeps roaring and her coat strips lift. He shifts his grip on the oar. The three giants lean in closer from above. The two drawing styles stay on their own sides of the straight line between the two fighters. Camera: slow, straight push in. Tamsin says, an order: \"You crack them. I burn them.\" Wherry says, a deal: \"For a new map.\" Sound: the flame roars, rubble patters down. No music. Full speed, no slow motion. Keep faces, clothes, weapons, left-right positions and the drawing style exactly as in the start frame. Add no text, captions or extra people."
+  },
+  {
+   "n": 20,
+   "clip": 5,
+   "d": 3.0,
+   "name": "Crack and burn",
+   "style": "NIGHT",
+   "refs": [
+    "wherry",
+    "tamsin",
+    "unlit",
+    "weapons"
+   ],
+   "beats": [
+    [
+     0,
+     "His oar slams a giant's chest. A star-shaped crack opens, and it is already closing. (Print)"
+    ],
+    [
+     0.9,
+     "One white line shoots into the crack just in time."
+    ],
+    [
+     1.2,
+     "A quarter of a second of nothing."
+    ],
+    [
+     1.45,
+     "The street lamps inside the giant come on one after another, and it bursts open with the colours of a sunrise. (Night)"
+    ]
+   ],
+   "camera": "Close on the hit, then a hard cut to the whole giant",
+   "sound": "Crack, breath in, bloom",
+   "motion": "The oar hits the giant's chest and a star-shaped crack opens. One white line of light shoots into it. A heartbeat of stillness. Then the street lamps inside the giant come on one after another and it bursts open with sunrise colours.",
+   "line": [],
+   "line_at": [],
+   "say": [],
+   "move": "Pilot Light",
+   "move_who": "Tamsin",
+   "move_at": 1.45,
+   "card": null,
+   "slot": null,
+   "picture_at": 2.2,
+   "edit": null,
+   "look": "first orange print, then dark blue with sunrise colours bursting out",
+   "start": 60.0,
+   "end": 63.0,
+   "image_prompt": "Redraw the attached storyboard frame as a finished film still. Keep its layout, poses, camera angle and left-right positions. Take faces, clothes and weapons from the attached character sheets.\n\nA giant lit up from the inside: one of the Unlit, a giant six storeys tall and made of solid darkness: broken black slate plates, sloped mountain shoulders, very long heavy arms, the street lamps it has swallowed stuck between the plates, and for a face a perfectly black round disc edged by a thin pale-gold ring of light, like a total eclipse. All the street lamps stuck in its body are burning warm gold. Sunrise light in rose, marigold and turquoise pours out through a star-shaped crack in its chest and through every seam between its plates, which are just starting to drift apart. In front of it, small and dark against the light, stand two people: on the left a broad man with a top-knot, his long oar still swung through, on the right a tall woman in a coat cut into strips, sliding to a stop on one knee, the flame on her pole blazing.\n\nStyle: hand-drawn 2D anime film frame in a copperplate-engraving look: thin precise ink lines, dense cross-hatching in the shadows, indigo and slate where it is still dark, blazing sunrise yellow, rose and violet wherever the light bursts out of a giant, strong silhouettes. Vertical 9:16, one single picture, no panel borders, no captions, no watermark.",
+   "gen": 3,
+   "rest": "the oar hitting the chest",
+   "shot_prompt": "Start exactly on the start frame and carry on from there. Whatever it already shows has already happened: do not repeat it or undo it. The giant is already lit from the inside. The street lamps in its body, all lit already, flare brighter, sunrise light pours through every seam, its plates drift apart, and it bursts open with sunrise colours. The man and the woman in front stay where they are, small and dark against the light. Camera: the whole giant, locked. Sound: one breath in, then a deep warm blast. No music. Full speed, no slow motion. Keep faces, clothes, weapons, left-right positions and the drawing style exactly as in the start frame. Add no text, captions or extra people."
+  },
+  {
+   "n": 21,
+   "clip": 5,
+   "d": 3.5,
+   "name": "Three in one swing",
+   "style": "NIGHT",
+   "refs": [
+    "wherry",
+    "tamsin",
+    "unlit",
+    "weapons"
+   ],
+   "beats": [
+    [
+     0,
+     "Her hook catches the rope at his waist and she swings him like a weight on a line."
+    ],
+    [
+     0.6,
+     "One full turn. His oar draws one torn marigold ring and cracks three giants at once."
+    ],
+    [
+     1.8,
+     "She goes through all three cracks. One, two, three, their chests burst open like sunrise and their black faces drop behind the roofs."
+    ]
+   ],
+   "camera": "Low above the roofs, looking up, locked",
+   "sound": "Rope snapping tight, three cracks, three blooms in rising notes",
+   "motion": "He swings in a full circle on the end of a rope, oar at full stretch, and cracks all three giants. The woman in white shoots through the three cracks as a thin white zig-zag. The giants burst open from inside one after another, from left to right, and sink behind the roofs.",
+   "line": [],
+   "line_at": [],
+   "say": [],
+   "move": "Wake + Pilot Light",
+   "move_who": "Wherry",
+   "move_at": 1.5,
+   "card": null,
+   "slot": null,
+   "picture_at": 2.35,
+   "edit": null,
+   "look": "blue engraving with sunrise colours bursting out",
+   "start": 63.0,
+   "end": 66.5,
+   "image_prompt": "Redraw the attached storyboard frame as a finished film still. Keep its layout, poses, camera angle and left-right positions. Take faces, clothes and weapons from the attached character sheets.\n\nHuge low-angle shot from the rooftops at night. Three giants stand over the houses: the Unlit, each one a giant six storeys tall and made of solid darkness: broken black slate plates, sloped mountain shoulders, very long heavy arms, a few dead street lamps it has swallowed stuck between the plates, and for a face a perfectly black round disc edged by a thin pale-gold ring of light, like a total eclipse. One swing of his oar has cracked all three in the chest. The left giant is already bursting open, sunrise colours pouring out of its chest, stone blocks and street lamps flying, its black face dropping behind the roofs. The middle one is just breaking: Tamsin, a tall woman in a long candle-white coat cut into strips, shoots out of its chest as a white streak, hook first. The right one is still whole, with a glowing crack. Large in the foreground Wherry, a broad, sun-browned ferryman of about thirty with wide-open, sharp brown eyes, a short dark beard, black hair in a rough knot held by a wooden peg, a bulky marigold life-vest made of stitched cork blocks (two blocks are missing from the right front) over a cream shirt, brick-red trousers rolled to the shin, cream rope wound round his waist and forearms, a brass ferry token on a cord round his neck, bare feet, and one dark wooden rowing oar, taller than he is, with a wide flat blade and a cream-painted tip. He is in full colour, at the end of a tight rope tied to the mast of a weather vane on a spire, at the end of his swing, body stretched in a long curve, the blade of the oar towards us.\n\nStyle: hand-drawn 2D anime film frame in a copperplate-engraving look: thin precise ink lines, dense cross-hatching in the shadows, indigo and slate where it is still dark, blazing sunrise yellow, rose and violet wherever the light bursts out of a giant, strong silhouettes. Vertical 9:16, one single picture, no panel borders, no captions, no watermark.",
+   "gen": 4,
+   "rest": null,
+   "shot_prompt": "Start exactly on the start frame and carry on from there. Whatever it already shows has already happened: do not repeat it or undo it. He hangs on the tight rope at the far end of his swing. The left giant is already bursting. The woman in white shoots out of the middle one and on into the crack in the right one as a thin white streak. The middle giant, then the right one, burst open from inside and sink behind the roofs. Camera: low above the roofs, looking up, locked. Sound: rope creaking, then two deep warm blasts, one after the other. No music. Full speed, no slow motion. Keep faces, clothes, weapons, left-right positions and the drawing style exactly as in the start frame. Add no text, captions or extra people."
+  },
+  {
+   "n": 22,
+   "clip": 5,
+   "d": 2.5,
+   "name": "The sky leans down",
+   "style": "BLACKOUT",
+   "refs": [
+    "unlit",
+    "vigil",
+    "weapons"
+   ],
+   "beats": [
+    [
+     0,
+     "Black sky. A thin gold line lights up from one side of the frame to the other."
+    ],
+    [
+     0.7,
+     "It is the edge of a face, as wide as the city and hanging over it like a lid."
+    ],
+    [
+     1.2,
+     "The lid comes down onto oar and pole. Their knees give, once, twice. Chimneys snap and the clock tower breaks in the middle."
+    ]
+   ],
+   "camera": "Low among the roofs, close behind the two of them",
+   "sound": "Everything falls away under one enormous low note, then stone snapping",
+   "motion": "The enormous black lid with its gold edge presses down on the oar and the pole. The two people sink to their knees in two jolts, arms shaking. The oar bends. Chimneys snap, and the clock tower behind them breaks in the middle.",
+   "line": [],
+   "line_at": [],
+   "say": [],
+   "move": null,
+   "move_who": null,
+   "move_at": null,
+   "card": null,
+   "slot": "one vast pale-gold ring, seen from below as a flat oval, and a band of cold blue haze behind the two people",
+   "picture_at": 1.8,
+   "edit": null,
+   "look": "almost black, thin engraved edges",
+   "start": 66.5,
+   "end": 69.0,
+   "image_prompt": "Redraw the attached storyboard frame as a finished film still. Keep its layout, poses, camera angle and left-right positions. Take faces, clothes and weapons from the attached character sheets.\n\nImpossible weight. The whole sky is one single giant and it is coming down on the city like the lid of a pot: the biggest of the Unlit, as wide as the whole city: a face like a vast, flat, perfectly black round lid edged by one thin pale-gold ring, and round it a body of broken black slate in which whole streets it has swallowed are stuck, roofs, bridges and dead street lamps hanging out of it at every angle. We look up at the flat black face from below, so its gold ring is a huge, wide, flat oval that runs off both sides of the frame. On the highest roof, seen from behind, large in the middle of the frame, two people hold it up with their weapons, knees bent, arms shaking: on the left a broad man in a marigold cork vest, black hair in a knot, pressing a long wooden oar against the gold edge so hard that it bends; on the right a tall woman in a long candle-white coat, grey-brown plait round her head, bracing a long black pole, her small blue-white flame pressed flat. Gold light rims their backs. In front of us a big brick chimney cracks. Behind them the clock tower snaps in the middle. Around them lies Vigil, a steep stone city stacked up a sea rock, every single street lamp dead, only the edges of its slate roofs, stairs and square clock tower showing.\n\nStyle: hand-drawn 2D anime film frame, almost completely black. The only light is one vast pale-gold ring, seen from below as a flat oval, and a band of cold blue haze behind the two people. Edges are picked out in thin engraved lines and everything else is lost in darkness. Vertical 9:16, one single picture, no panel borders, no captions, no watermark.",
+   "gen": 3,
+   "rest": null,
+   "shot_prompt": "Start exactly on the start frame and carry on from there. Whatever it already shows has already happened: do not repeat it or undo it. The enormous black lid with its gold edge keeps pressing down on the oar and the pole. The two people sink lower in two jolts, arms shaking. The oar, already bent, bends further. The broken top of the brick chimney in front slides off and the snapped top of the clock tower topples. Camera: low among the roofs, close behind the two of them. Sound: everything falls away under one enormous low note, then stone snapping. No music. Full speed, no slow motion. Keep faces, clothes, weapons, left-right positions and the drawing style exactly as in the start frame. Add no text, captions or extra people."
+  },
+  {
+   "n": 23,
+   "clip": 5,
+   "d": 2.0,
+   "name": "Not enough light",
+   "style": "BLACKOUT",
+   "refs": [
+    "tamsin",
+    "wherry"
+   ],
+   "beats": [
+    [
+     0,
+     "The wind of the falling sky blows her flame out."
+    ],
+    [
+     0.45,
+     "An empty cage and a thread of smoke. For the first time she is afraid."
+    ],
+    [
+     1.4,
+     "His hand closes on the pole below hers."
+    ]
+   ],
+   "camera": "Close-up, locked",
+   "sound": "Roaring wind. The flame snaps out. The wind goes on",
+   "motion": "The wind pulls at her collar and blows her flame out. The last thread of smoke leaves the empty cage and she stares at it. A big rope-wrapped hand comes in from the left and closes on the pole below hers.",
+   "line": [
+    [
+     "Tamsin",
+     "Not enough light."
+    ]
+   ],
+   "line_at": [
+    0.6
+   ],
+   "say": [
+    "small, honest"
+   ],
+   "move": null,
+   "move_who": null,
+   "move_at": null,
+   "card": null,
+   "slot": "faint pale-gold ring light from above",
+   "picture_at": 1.6,
+   "edit": null,
+   "look": "almost black, thin engraved edges",
+   "start": 69.0,
+   "end": 71.0,
+   "image_prompt": "Redraw the attached storyboard frame as a finished film still. Keep its layout, poses, camera angle and left-right positions. Take faces, clothes and weapons from the attached character sheets.\n\nIntimate close-up. On the right Tamsin, a woman in her late forties with a pale angular face, ash-brown hair going grey in one thick plait coiled round her crown, an old burn scar on the left side of her jaw and the high collar of a candle-white waxed canvas coat. She stares at the small iron cage at the top of her black pole. The flame in it has just been blown out and one thread of smoke rises from it. She is afraid for the first time. From the left a second hand, big, bare and sun-browned, cream rope wound round the forearm, closes on the pole just below her soot-black hand.\n\nStyle: hand-drawn 2D anime film frame, almost completely black. The only light is faint pale-gold ring light from above. Edges are picked out in thin engraved lines and everything else is lost in darkness. Vertical 9:16, one single picture, no panel borders, no captions, no watermark.",
+   "gen": 3,
+   "rest": null,
+   "shot_prompt": "Start exactly on the start frame and carry on from there. Whatever it already shows has already happened: do not repeat it or undo it. Wind pulls at her collar. The last thread of smoke leaves the empty cage and she stares at it. The big rope-wrapped hand on the left tightens on the pole below hers. Camera: close-up, locked. Tamsin says, small, honest: \"Not enough light.\" Sound: roaring wind. No music. Full speed, no slow motion. Keep faces, clothes, weapons, left-right positions and the drawing style exactly as in the start frame. Add no text, captions or extra people."
+  },
+  {
+   "n": 24,
+   "clip": 5,
+   "d": 4.0,
+   "name": "Everyone throws",
+   "style": "BLACKOUT",
+   "refs": [
+    "pip",
+    "bo",
+    "vigil"
+   ],
+   "beats": [
+    [
+     0,
+     "Pip throws one tiny tin lamp straight up. It hangs."
+    ],
+    [
+     1.0,
+     "Auntie Bo throws the candle off the wedding cake. Her face does not change."
+    ],
+    [
+     1.7,
+     "One window throws a lamp. Then a street. Then the whole city throws every lamp it has at the sky."
+    ]
+   ],
+   "camera": "Two close shots, then one locked wide up the hill of roofs",
+   "sound": "One tin clank and a whoosh. One more. Then thousands, and a choir",
+   "motion": "The apprentice hurls one small lit lamp straight up. Behind him a window throws one. Then a whole street. Then the entire city throws its lamps at the sky at once. They tumble end over end like thrown stones.",
+   "line": [],
+   "line_at": [],
+   "say": [],
+   "move": null,
+   "move_who": null,
+   "move_at": null,
+   "card": null,
+   "slot": "the gold edge of the sky at the top and hundreds of small warm gold flames, some near and most far away",
+   "picture_at": 3.2,
+   "edit": null,
+   "look": "almost black, thin engraved edges",
+   "start": 71.0,
+   "end": 75.0,
+   "image_prompt": "Redraw the attached storyboard frame as a finished film still. Keep its layout, poses, camera angle and left-right positions. Take faces, clothes and weapons from the attached character sheets.\n\nWide view up a steep hill of rooftops at night: Vigil, a steep stone city stacked up a sea rock, every single street lamp dead, only the edges of its slate roofs, stairs and square clock tower showing. No water in the picture. The clock tower on the right is snapped off and tilting. Across the top hangs the curved gold edge of the falling black sky, with upside-down streets dangling from it. The whole city is throwing: from every open window, balcony, stair and chimney people lean out and hurl dented tin lamps with wire handles at the sky with all their strength, like a crowd throwing stones. Hundreds of lit lamps are tumbling end over end at every height, eight or ten of them huge and close to us, handle and tin roof clearly visible. In the near foreground on the left Pip, a skinny, freckled young apprentice with ginger hair, round wire spectacles, a dull, dented brass fire helmet far too large, a cream shirt, a dark blue apron and a fat brown sketchbook, helmet crooked, hopping on one foot, has just thrown the first one, one arm at full stretch, hand empty.\n\nStyle: hand-drawn 2D anime film frame, almost completely black. The only light is the gold edge of the sky at the top and hundreds of small warm gold flames, some near and most far away. Edges are picked out in thin engraved lines and everything else is lost in darkness. Vertical 9:16, one single picture, no panel borders, no captions, no watermark.",
+   "gen": 4,
+   "rest": "the close-ups of Pip's and Auntie Bo's throws",
+   "shot_prompt": "Start exactly on the start frame and carry on from there. Whatever it already shows has already happened: do not repeat it or undo it. The whole city keeps throwing its lamps at the sky. They tumble end over end like thrown stones, hundreds of them, some huge and close to us. The boy on the left, who has just thrown his, watches it go up. Camera: locked wide, up the hill of roofs. Sound: thousands of tin lamps clanking and whooshing upward. No music. Full speed, no slow motion. Keep faces, clothes, weapons, left-right positions and the drawing style exactly as in the start frame. Add no text or captions. Keep the whole crowd of townspeople."
+  },
+  {
+   "n": 25,
+   "clip": 6,
+   "d": 2.0,
+   "name": "The stair",
+   "style": "BLACKOUT",
+   "refs": [
+    "tamsin",
+    "wherry"
+   ],
+   "beats": [
+    [
+     0,
+     "Every lamp hangs at the top of its throw. One heartbeat. Above them the gold edge of the sky is still coming down."
+    ],
+    [
+     0.3,
+     "Her boot lands on the first. It flares white, goes dark and drops. She is already on the next."
+    ],
+    [
+     0.8,
+     "Below her on a rope, upside down, arms folded: Wherry, mildly concerned."
+    ]
+   ],
+   "camera": "Racing straight up with them",
+   "sound": "A run of glass notes, climbing",
+   "motion": "She springs upward from lamp to lamp. Each lamp flares white under her boot, goes dark and drops away. Below her the big man is pulled up by a rope round one ankle, upside down, arms folded.",
+   "line": [],
+   "line_at": [],
+   "say": [],
+   "move": null,
+   "move_who": null,
+   "move_at": null,
+   "card": null,
+   "slot": "the gold edge of the sky, hundreds of small warm gold lamps and one zig-zag of white flares",
+   "picture_at": 1.35,
+   "edit": "Easier to generate: a man falling feet first past the lamps, arms folded. Then turn that clip upside down in the editor.",
+   "look": "almost black, thin engraved edges",
+   "start": 75.0,
+   "end": 77.0,
+   "image_prompt": "Redraw the attached storyboard frame as a finished film still. Keep its layout, poses, camera angle and left-right positions. Take faces, clothes and weapons from the attached character sheets.\n\nHigh above the clouds hundreds of small lit tin lamps hang tumbling in mid-air up the whole height of the frame, just about to fall. Across the top hangs the curved gold edge of the falling black sky, upside-down streets dangling from it. A rising zig-zag of white flares marks the lamps she has already used. Near the top right Tamsin, a tall, narrow woman in her late forties with a pale angular face, ash-brown hair going grey in one thick plait coiled round her crown, an old burn scar on the left side of her jaw, a long, belted lamplighter's coat of candle-white waxed canvas, closed to the knee, whose hem is cut into long strips burnt black at the tips, rolled sleeves, forearms black with lamp soot, a chest strap of small glass bulbs (all broken and dark), and one black steel lamplighter's pole, taller than she is, topped by a small iron cage with one small gold lamp inside it, with a short white-hot steel hook just below it, springs from one lamp to the next. Below her, on the left, halfway up the frame, on a tight rope that runs from one ankle to her waist, hangs Wherry, a broad, sun-browned ferryman of about thirty with wide-open, sharp brown eyes, a short dark beard, black hair in a rough knot held by a wooden peg, a bulky marigold life-vest made of stitched cork blocks (two blocks are missing from the right front) over a cream shirt, brick-red trousers rolled to the shin, cream rope wound round his waist and forearms, a brass ferry token on a cord round his neck, bare feet, and one dark wooden rowing oar, taller than he is, with a wide flat blade and a cream-painted tip. He is being hauled up feet first, upside down, arms folded, beard pointing at the sky, mildly concerned.\n\nStyle: hand-drawn 2D anime film frame, almost completely black. The only light is the gold edge of the sky, hundreds of small warm gold lamps and one zig-zag of white flares. Edges are picked out in thin engraved lines and everything else is lost in darkness. Vertical 9:16, one single picture, no panel borders, no captions, no watermark.",
+   "gen": 3,
+   "rest": null,
+   "shot_prompt": "Start exactly on the start frame and carry on from there. Whatever it already shows has already happened: do not repeat it or undo it. She springs upward from lamp to lamp. Each lamp flares white under her boot, goes dark and drops away. Below her the big man is pulled up by a rope round one ankle, upside down, arms folded. Camera: racing straight up with them. Sound: a run of glass notes, climbing. No music. Full speed, no slow motion. Keep faces, clothes, weapons, left-right positions and the drawing style exactly as in the start frame. Add no text, captions or extra people."
+  },
+  {
+   "n": 26,
+   "clip": 6,
+   "d": 1.5,
+   "name": "Above the clouds",
+   "style": "PRINT",
+   "refs": [
+    "wherry",
+    "unlit"
+   ],
+   "beats": [
+    [
+     0,
+     "She lets go. Orange floods the whole sky from the tip of his oar."
+    ],
+    [
+     0.4,
+     "One tiny man, oar drawn all the way back, in front of a face as big as the sky. Slate walls full of swallowed houses close in from both sides like shutters."
+    ]
+   ],
+   "camera": "Extreme wide, hanging at the top of the arc",
+   "sound": "Every lamp chime in the film stacked into one rising note",
+   "motion": "He hangs at the top of the arc with the oar drawn back. Two gigantic slate walls full of houses close in slowly from both sides like shutters. Rope ends and small lamps drift. The orange sky spreads outward from the tip of his oar.",
+   "line": [],
+   "line_at": [],
+   "say": [],
+   "move": "Landfall",
+   "move_who": "Wherry",
+   "move_at": 0.35,
+   "card": null,
+   "slot": null,
+   "picture_at": 1.1,
+   "edit": null,
+   "look": "orange linocut print",
+   "start": 77.0,
+   "end": 78.5,
+   "image_prompt": "Redraw the attached storyboard frame as a finished film still. Keep its layout, poses, camera angle and left-right positions. Take faces, clothes and weapons from the attached character sheets.\n\nAbove a sea of flat cream clouds, seen from behind, Wherry, a broad, sun-browned ferryman of about thirty with wide-open, sharp brown eyes, a short dark beard, black hair in a rough knot held by a wooden peg, a bulky marigold life-vest made of stitched cork blocks (two blocks are missing from the right front) over a cream shirt, brick-red trousers rolled to the shin, cream rope wound round his waist and forearms, a brass ferry token on a cord round his neck, bare feet, and one dark wooden rowing oar, taller than he is, with a wide flat blade and a cream-painted tip. He is small, bright cream and vermilion, and hangs in mid-air with the oar drawn all the way back behind his head. In front of him the giant's face fills the frame: a perfectly black disc edged with a thin cream ring. From the left and the right two enormous walls of black slate close in like shutters, and whole swallowed streets stick out of them sideways, houses, stairs, bridges and dead lamps as simple black cut shapes. The city's thrown lamps hang all round him as small cream dots. The whole sky has turned flat, blazing marigold. The poster image of the film.\n\nStyle: hand-drawn 2D anime film frame in a bold linocut-print look: thick black brush contours, flat inks in marigold, vermilion and cream, slightly misregistered colour, paper grain, any sun rays in two shades of marigold, huge simple shapes, the picture running off every edge. Vertical 9:16, one single picture, no panel borders, no captions, no watermark.",
+   "gen": 3,
+   "rest": null,
+   "shot_prompt": "Start exactly on the start frame and carry on from there. Whatever it already shows has already happened: do not repeat it or undo it. He hangs at the top of the arc with the oar drawn back. Two gigantic slate walls full of houses close in slowly from both sides like shutters. Rope ends and small lamps drift. The sky is already orange from edge to edge and stays that way. Camera: extreme wide, hanging at the top of the arc. Sound: hundreds of tiny glass chimes, rising. No music. Full speed, no slow motion. Keep faces, clothes, weapons, left-right positions and the drawing style exactly as in the start frame. Add no text, captions or extra people."
+  },
+  {
+   "n": 27,
+   "clip": 6,
+   "d": 2.5,
+   "name": "Landfall",
+   "style": "INVERT",
+   "refs": [
+    "wherry",
+    "unlit"
+   ],
+   "beats": [
+    [
+     0,
+     "Contact. The picture inverts and holds. No sound at all."
+    ],
+    [
+     0.6,
+     "The sea far below sinks into a bowl and one thin red crack forks across the face from edge to edge."
+    ],
+    [
+     1.4,
+     "Tamsin goes in as one white line, and every lamp in the sky streams in after her. Colour floods the crack."
+    ]
+   ],
+   "camera": "One held frame, then a locked wide",
+   "sound": "One hit, then complete silence until the lamps go in",
+   "motion": "The picture holds dead still for half a second. Then one jagged red crack runs across the whole black disc from edge to edge and the sea far below sinks into a bowl. A thin white line and a stream of small lights rush into the crack, and colour floods out of it.",
+   "line": [],
+   "line_at": [],
+   "say": [],
+   "move": null,
+   "move_who": null,
+   "move_at": null,
+   "card": null,
+   "slot": null,
+   "picture_at": 1.05,
+   "edit": "Hold the first frame for 0.6 seconds with no sound. This is the only complete silence after the title.",
+   "look": "black and white, only the crack is red",
+   "start": 78.5,
+   "end": 81.0,
+   "image_prompt": "Redraw the attached storyboard frame as a finished film still. Keep its layout, poses, camera angle and left-right positions. Take faces, clothes and weapons from the attached character sheets.\n\nOn the left, seen from behind and about a third of the frame tall, a man with a top-knot and a cork-block vest drives the blade of his long oar into a gigantic black disc, just right of its centre, and one forked, jagged vermilion crack races across the whole disc from edge to edge. Torn rings of pressure spread from the point of contact. The crack is the only red thing in the picture. Far below, the sea has been pressed into a bowl. Maximum force, almost abstract.\n\nStyle: anime impact frame in inverted colour: stark black and white, vermilion in one place only, the crack. Raw brush texture, hand-cut speed lines of uneven length. Vertical 9:16, one single picture, no panel borders, no captions, no watermark.",
+   "gen": 3,
+   "rest": null,
+   "shot_prompt": "Start exactly on the start frame and carry on from there. Whatever it already shows has already happened: do not repeat it or undo it. The picture holds dead still for half a second. The jagged red crack grows new branches across the black disc and the sea far below sinks deeper into its bowl. Then a thin white line and a stream of small lights rush into the crack, and colour floods out of it. Camera: locked wide. Sound: one hit, then complete silence until the lamps go in. No music. Full speed, no slow motion. Keep faces, clothes, weapons, left-right positions and the drawing style exactly as in the start frame. Add no text, captions or extra people."
+  },
+  {
+   "n": 28,
+   "clip": 6,
+   "d": 3.5,
+   "name": "Morning",
+   "style": "DAWN",
+   "refs": [
+    "wherry",
+    "tamsin",
+    "pip",
+    "vigil"
+   ],
+   "beats": [
+    [
+     0,
+     "The black face folds open like shutters. Behind it is the sun."
+    ],
+    [
+     1.4,
+     "Three of them on the ledge, from behind. Pip has never seen a morning."
+    ],
+    [
+     3.0,
+     "He lowers his lamp."
+    ]
+   ],
+   "camera": "Slow crane up behind them to the horizon",
+   "sound": "Birds, then the full theme, both melodies at once",
+   "motion": "The black sky folds open like shutters and sunlight pours in. Small lamps fall into the sea and splash gold. The boy on the ledge slowly lowers his lamp. Coat strips and rope ends move in the morning wind.",
+   "line": [
+    [
+     "Pip",
+     "What is that?"
+    ],
+    [
+     "Tamsin",
+     "Morning."
+    ]
+   ],
+   "line_at": [
+    1.5,
+    2.7
+   ],
+   "say": [
+    "tiny voice, full of wonder",
+    "soft, almost smiling"
+   ],
+   "move": null,
+   "move_who": null,
+   "move_at": null,
+   "card": null,
+   "slot": null,
+   "picture_at": 2.4,
+   "edit": null,
+   "look": "full sunrise colour with fine ink lines",
+   "start": 81.0,
+   "end": 84.5,
+   "image_prompt": "Redraw the attached storyboard frame as a finished film still. Keep its layout, poses, camera angle and left-right positions. Take faces, clothes and weapons from the attached character sheets.\n\nThe first sunrise in a hundred years. The night sky has folded open like tall shutters and a vast golden dawn pours through over a steep stone city, now in full colour: rose and turquoise roofs, glittering sea. A thousand small tin lamps are falling back into the water, each one a gold splash. The sun is one clean, warm, round disc just above the sea. In the foreground three people stand on the ledge of the clock tower, seen from behind. On the left, nearest to us and cut off by the lower edge, Wherry, a broad, sun-browned ferryman of about thirty with wide-open, sharp brown eyes, a short dark beard, black hair in a rough knot held by a wooden peg, a bulky marigold life-vest made of stitched cork blocks (two blocks are missing from the right front) over a cream shirt, brick-red trousers rolled to the shin, cream rope wound round his waist and forearms, a brass ferry token on a cord round his neck, bare feet, and one dark wooden rowing oar, taller than he is, with a wide flat blade and a cream-painted tip. In the middle, right at the edge, small, Pip, a skinny, freckled young apprentice with ginger hair, round wire spectacles, a dull, dented brass fire helmet far too large, a cream shirt, a dark blue apron and a fat brown sketchbook, with a tiny tin lamp in his raised hand. On the right Tamsin, a tall, narrow woman in her late forties with a pale angular face, ash-brown hair going grey in one thick plait coiled round her crown, an old burn scar on the left side of her jaw, a long, belted lamplighter's coat of candle-white waxed canvas, closed to the knee, whose hem is cut into long strips burnt black at the tips, rolled sleeves, forearms black with lamp soot, a chest strap of small glass bulbs (all broken and dark), and one black steel lamplighter's pole, taller than she is, topped by a small iron cage which is closed, empty and unlit, with a cold steel hook just below it.\n\nStyle: hand-drawn 2D anime film frame in a new look that joins both: fine engraved ink lines over rich flat colour in marigold, rose, turquoise and cream, golden sunrise light, painted clouds. Vertical 9:16, one single picture, no panel borders, no captions, no watermark.",
+   "gen": 4,
+   "rest": null,
+   "shot_prompt": "Start exactly on the start frame and carry on from there. Whatever it already shows has already happened: do not repeat it or undo it. The night sky is open and sunlight keeps pouring in. Small lamps fall into the sea and splash gold. The boy on the ledge slowly lowers his lamp. Coat strips and rope ends move in the morning wind. Camera: slow crane up behind them to the horizon. Pip says, tiny voice, full of wonder: \"What is that?\" Tamsin says, soft, almost smiling: \"Morning.\" Sound: birds, small splashes, a light wind. No music. Full speed, no slow motion. Keep faces, clothes, weapons, left-right positions and the drawing style exactly as in the start frame. Add no text, captions or extra people."
+  },
+  {
+   "n": 29,
+   "clip": 6,
+   "d": 3.5,
+   "name": "Rowing backwards",
+   "style": "DAWN",
+   "refs": [
+    "wherry",
+    "tamsin",
+    "pip",
+    "bo"
+   ],
+   "beats": [
+    [
+     0,
+     "On the pier Tamsin points at the rising sun."
+    ],
+    [
+     0.9,
+     "Wherry sits facing it, eyes locked on the sun, and rows with all his strength. The boat shoots off the other way, behind his back."
+    ],
+    [
+     2.9,
+     "Auntie Bo looks at us."
+    ]
+   ],
+   "camera": "Wide, locked, the joke plays in one frame",
+   "sound": "Oars and gulls",
+   "motion": "He rows hard with two plain oars, staring at the sun, and the boat slides away to the left, backwards. The woman on the pier keeps pointing right. The boy looks after the boat. The old lady looks at the camera.",
+   "line": [
+    [
+     "Tamsin",
+     "Port Sunday. That way."
+    ],
+    [
+     "Pip",
+     "He's rowing backwards."
+    ]
+   ],
+   "line_at": [
+    0.15,
+    1.95
+   ],
+   "say": [
+    "kindly",
+    "baffled"
+   ],
+   "move": null,
+   "move_who": null,
+   "move_at": null,
+   "card": null,
+   "slot": null,
+   "picture_at": 2.3,
+   "edit": null,
+   "look": "full sunrise colour with fine ink lines",
+   "start": 84.5,
+   "end": 88.0,
+   "image_prompt": "Redraw the attached storyboard frame as a finished film still. Keep its layout, poses, camera angle and left-right positions. Take faces, clothes and weapons from the attached character sheets.\n\nBright morning at a small stone pier, wide comedy framing. On the right Tamsin, a tall, narrow woman in her late forties with a pale angular face, ash-brown hair going grey in one thick plait coiled round her crown, an old burn scar on the left side of her jaw, a long, belted lamplighter's coat of candle-white waxed canvas, closed to the knee, whose hem is cut into long strips burnt black at the tips, rolled sleeves, forearms black with lamp soot, a chest strap of small glass bulbs (all broken and dark), and one black steel lamplighter's pole, taller than she is, topped by a small iron cage which is closed, empty and unlit, with a cold steel hook just below it, stands on the pier with one arm stretched out and an open hand, and points at the huge rising sun on the right. Next to her Pip, a skinny, freckled young apprentice with ginger hair, round wire spectacles, a dull, dented brass fire helmet far too large, a cream shirt, a dark blue apron and a fat brown sketchbook, looks left, confused. On the left Wherry, a broad, sun-browned ferryman of about thirty with heavy sleepy eyelids, a short dark beard, black hair in a rough knot held by a wooden peg, a bulky marigold life-vest made of stitched cork blocks (two blocks are missing from the right front) over a cream shirt, brick-red trousers rolled to the shin, cream rope wound round his waist and forearms, a brass ferry token on a cord round his neck, bare feet, and one dark wooden rowing oar, taller than he is, with a wide flat blade and a cream-painted tip. He sits in his small marigold ferryboat facing the sun, eyes locked on it, heaving on a pair of plain oars, so the boat shoots away to the left behind his back. His big oar lies across the boat and a new paper map is tucked into his vest. Its cover shows a black sailing boat with red sails and the words PORT SUNDAY. Behind him in the boat Auntie Bo, a tiny, round, permanently unimpressed old lady in a plum travelling coat and a flowered headscarf, sitting on an enormous wedding gift box tied with cream ribbon, stares flatly at us.\n\nStyle: hand-drawn 2D anime film frame in a new look that joins both: fine engraved ink lines over rich flat colour in marigold, rose, turquoise and cream, golden sunrise light, painted clouds. Vertical 9:16, one single picture, no panel borders, no captions, no watermark.",
+   "gen": 4,
+   "rest": null,
+   "shot_prompt": "Start exactly on the start frame and carry on from there. Whatever it already shows has already happened: do not repeat it or undo it. He rows hard with two plain oars, staring at the sun, and the boat slides away to the left, backwards. The woman on the pier keeps pointing right. The boy looks after the boat. The old lady looks at the camera. Camera: wide, locked, the joke plays in one frame. Tamsin says, kindly: \"Port Sunday. That way.\" Pip says, baffled: \"He's rowing backwards.\" Sound: oars and gulls. No music. Full speed, no slow motion. Keep faces, clothes, weapons, left-right positions and the drawing style exactly as in the start frame. Add no text, captions or extra people."
+  },
+  {
+   "n": 30,
+   "clip": 6,
+   "d": 2.0,
+   "name": "Wrong island, again",
+   "style": "PAPER",
+   "refs": [
+    "wherry"
+   ],
+   "beats": [
+    [
+     0,
+     "The framing of shot 1 in a world of cut paper. A paper paw the size of a house is falling. The sign says 1."
+    ],
+    [
+     0.5,
+     "Blue-and-white porcelain and a giant crab claw. The sign says 2."
+    ],
+    [
+     1.0,
+     "Chalk on a blackboard and a giant goose foot. The sign says 3."
+    ],
+    [
+     1.5,
+     "Stained glass and a giant whale tail. The sign says 4. Cut straight back to shot 1."
+    ]
+   ],
+   "camera": "Exactly the framing of shot 1, four hard cuts",
+   "sound": "One whoosh that peaks on the first frame of shot 1",
+   "motion": "The giant mole's paw drops toward him. He turns his map and does not notice.",
+   "line": [
+    [
+     "Wherry",
+     "Huh."
+    ]
+   ],
+   "line_at": [
+    0.1
+   ],
+   "say": [
+    "the same puzzled hum as in shot 2"
+   ],
+   "move": null,
+   "move_who": null,
+   "move_at": null,
+   "card": "CHAT DECIDES",
+   "slot": null,
+   "picture_at": 0.3,
+   "edit": "Four pictures, half a second each. Ask for the same layout three more times: painted blue-and-white porcelain with a crab claw and sign 2, white chalk on a blackboard with a goose foot and sign 3, stained glass with a whale tail and sign 4.",
+   "look": "layered cut paper",
+   "start": 88.0,
+   "end": 90.0,
+   "image_prompt": "Redraw the attached storyboard frame as a finished film still. Keep its layout, poses, camera angle and left-right positions. Take faces, clothes and weapons from the attached character sheets.\n\nLow angle up a narrow, steep street built entirely from layered cut paper. A gigantic cut-paper mole in soft teal, taller than the rooftops, with a long pink nose and tiny closed eyes, leans over the street, one house-sized pink digging paw with five blunt claws already dropping from the top of the frame. In the middle, a quarter of the frame tall, stands a cut-paper version of Wherry, a broad, sun-browned ferryman of about thirty with heavy sleepy eyelids, a short dark beard, black hair in a rough knot held by a wooden peg, a bulky marigold life-vest made of stitched cork blocks over a cream shirt, brick-red trousers rolled to the shin, cream rope wound round his waist and forearms, a brass ferry token on a cord round his neck, bare feet, and one dark wooden rowing oar, taller than he is, with a wide flat blade and a cream-painted tip. He holds a big map upside down and is completely unaware. The paper lamp post beside him carries a small sign with the number 1. The bottom third of the picture is strips of pale blue paper water that mirror the street and Wherry upside down, with paper bushes and big paper flowers along the lower edge.\n\nStyle: everything built from layered cut paper: coloured card with visible cut edges, soft shadows between the layers, candy-bright pink, mint and lemon, handmade and playful. Vertical 9:16, one single picture, no panel borders, no captions, no watermark.",
+   "gen": 3,
+   "rest": "the other three worlds",
+   "shot_prompt": "Start exactly on the start frame and carry on from there. Whatever it already shows has already happened: do not repeat it or undo it. The giant mole's paw drops toward him. He turns his map and does not notice. Camera: exactly the framing of the start frame, locked, no cuts. Wherry says, a short puzzled hum: \"Huh.\" Sound: one whoosh, loudest on the very last frame. No music. Full speed, no slow motion. Keep faces, clothes, weapons, left-right positions and the drawing style exactly as in the start frame. Add no text, captions or extra people."
+  }
+ ],
+ "sheets": [
+  {
+   "id": "wherry",
+   "name": "Wherry",
+   "role": "The ferryman who is always lost",
+   "why": "He rows facing the place he wants to reach, so the boat always goes the other way.",
+   "look": "A broad, sun-browned ferryman of about thirty with heavy sleepy eyelids, a short dark beard, black hair in a rough knot held by a wooden peg, a bulky marigold life-vest made of stitched cork blocks over a cream shirt, brick-red trousers rolled to the shin, cream rope wound round his waist and forearms, a brass ferry token on a cord round his neck, bare feet, and one dark wooden rowing oar, taller than he is, with a wide flat blade and a cream-painted tip."
+  },
+  {
+   "id": "tamsin",
+   "name": "Captain Tamsin Tallow",
+   "role": "Keeper of the lamps",
+   "why": "She has kept a whole city lit every night for thirty years. She does not like surprises.",
+   "look": "A tall, narrow woman in her late forties with a pale angular face, ash-brown hair going grey in one thick plait coiled round her crown, an old burn scar on the left side of her jaw, a long, belted lamplighter's coat of candle-white waxed canvas, closed to the knee, whose hem is cut into long strips burnt black at the tips, rolled sleeves, forearms black with lamp soot, a chest strap of small glass bulbs (glowing softly), and one black steel lamplighter's pole, taller than she is, topped by a small iron cage holding a blue-white flame, with a short white-hot steel hook just below it."
+  },
+  {
+   "id": "unlit",
+   "name": "The Unlit",
+   "role": "Giants that only exist where it is dark",
+   "why": "Break one and it closes again. Light one from the inside and it is gone.",
+   "look": "Each one is a giant six storeys tall and made of solid darkness: broken black slate plates, sloped mountain shoulders, very long heavy arms, a few dead street lamps it has swallowed stuck between the plates, and for a face a perfectly black round disc edged by a thin pale-gold ring of light, like a total eclipse."
+  },
+  {
+   "id": "weapons",
+   "name": "The oar, the pole and the map",
+   "role": "Size and shape of everything they carry",
+   "why": "Attach this whenever a weapon or the map is in the picture.",
+   "look": "Both weapons and the map."
+  },
+  {
+   "id": "pip",
+   "name": "Pip",
+   "role": "The apprentice",
+   "why": "Has never seen a morning.",
+   "look": "A skinny, freckled young apprentice with ginger hair, round wire spectacles, a dull, dented brass fire helmet far too large, a cream shirt, a dark blue apron and a fat brown sketchbook."
+  },
+  {
+   "id": "bo",
+   "name": "Auntie Bo",
+   "role": "The passenger",
+   "why": "Was only going to a wedding.",
+   "look": "A tiny, round, permanently unimpressed old lady in a plum travelling coat and a flowered headscarf, sitting on an enormous wedding gift box tied with cream ribbon."
+  },
+  {
+   "id": "vigil",
+   "name": "Vigil",
+   "role": "The city of lamps",
+   "why": "Where the lamps go out, the giants come in.",
+   "look": "A steep stone city stacked up a sea rock under a moonless, almost black night sky, with thousands of blue-white street lamps on black iron posts, narrow stairs, arched bridges, slate roofs and one tall square clock tower."
+  }
+ ],
+ "moves": [
+  {
+   "who": "Wherry",
+   "name": "Wake",
+   "what": "He hits now. The damage arrives a moment later, like the wake behind a boat."
+  },
+  {
+   "who": "Wherry",
+   "name": "Low Tide",
+   "what": "Oar into the ground. The street goes out from under everyone, like a rug being shaken."
+  },
+  {
+   "who": "Wherry",
+   "name": "Ballast",
+   "what": "He plants his feet. Whatever hits him pushes him down into the ground, never back."
+  },
+  {
+   "who": "Wherry",
+   "name": "Landfall",
+   "what": "The finisher. The whole sky turns to print before the swing even starts."
+  },
+  {
+   "who": "Tamsin",
+   "name": "Wick-step",
+   "what": "She steps into one lit lamp and out of another. The lamp she leaves goes dark."
+  },
+  {
+   "who": "Tamsin",
+   "name": "Melt",
+   "what": "Her hook is white-hot. What it cuts sags apart like candle wax."
+  },
+  {
+   "who": "Tamsin",
+   "name": "Pilot Light",
+   "what": "She goes in through a crack as one small flame and lights the giant from inside."
+  },
+  {
+   "who": "Tamsin",
+   "name": "Good Morning",
+   "what": "Pilot Light, with a whole city's lamps behind it."
+  }
+ ],
+ "styles": {
+  "NIGHT": "hand-drawn 2D anime film frame in a copperplate-engraving look: thin precise ink lines, dense cross-hatching in the shadows, indigo, slate and silver, cold blue-white lamplight, strong silhouettes.",
+  "PRINT": "hand-drawn 2D anime film frame in a bold linocut-print look: thick black brush contours, flat inks in marigold, vermilion and cream, slightly misregistered colour, paper grain, any sun rays in two shades of marigold, huge simple shapes, the picture running off every edge.",
+  "SPLIT": "hand-drawn 2D anime film frame, one continuous scene in two looks that meet along {slot}. Wherry's side, on the left: linocut print, thick black brush contours, flat marigold, vermilion and cream, paper grain. Tamsin's side, on the right: copperplate engraving, thin ink lines, cross-hatching, indigo and silver, blue-white light.",
+  "BLACKOUT": "hand-drawn 2D anime film frame, almost completely black. The only light is {slot}. Edges are picked out in thin engraved lines and everything else is lost in darkness.",
+  "INVERT": "anime impact frame in inverted colour: stark black and white, vermilion in one place only, the crack. Raw brush texture, hand-cut speed lines of uneven length.",
+  "DAWN": "hand-drawn 2D anime film frame in a new look that joins both: fine engraved ink lines over rich flat colour in marigold, rose, turquoise and cream, golden sunrise light, painted clouds.",
+  "PAPER": "everything built from layered cut paper: coloured card with visible cut edges, soft shadows between the layers, candy-bright pink, mint and lemon, handmade and playful."
+ }
+}
