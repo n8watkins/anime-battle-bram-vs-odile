@@ -2,7 +2,7 @@
 
 A 90-second vertical action anime about a sword duel, made with AI pictures and AI video.
 
-**Bram Kedge** is a huge, calm, polite swordsman who is always lost. He fights with one long iron bar forged from a ship's anchor. **Captain Odile Cresset** keeps the lamps lit in a city where it is always night. She jumps from lamp to lamp with a white-hot sabre. She sees a man strolling through the dark, decides he must be one of the giants, and attacks first.
+**Bram Kedge** is a huge, calm, polite swordsman on the wrong island, with a map of some other one. He fights with one long iron bar forged from a ship's anchor. **Captain Odile Cresset** keeps the lamps lit in a city where it is always night. She jumps from lamp to lamp with a white-hot sabre. She sees a man strolling through the dark, decides he must be one of the giants, and attacks first.
 
 All characters and places here are original.
 
@@ -10,8 +10,9 @@ All characters and places here are original.
 
 - [x] Both fighters designed
 - [x] Picture prompts for the fighters and the clash
-- [ ] Story and prompts for all six clips
-- [ ] Painted pictures added to `pictures/`
+- [x] Story and prompts for all six clips
+- [ ] Both fighters and the clash added to `pictures/`
+- [ ] Starting pictures for clips 1, 3, 4, 5 and 6
 - [ ] Five-second motion test
 - [ ] Six clips made
 - [ ] Edited together with sound
@@ -20,6 +21,9 @@ All characters and places here are original.
 
 | Folder or file | What it is |
 |---|---|
+| `story.md` | The story, the six clips and the moves |
+| `start-pictures.md` | ChatGPT prompts for the starting picture of each clip |
+| `video-prompts.md` | Kling 4.5 prompts for the six clips |
 | `characters/` | Picture prompts for both fighters and the clash |
 | `pictures/` | The finished paintings go here |
 | `budget.md` | What the video costs on each site |
