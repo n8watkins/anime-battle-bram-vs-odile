@@ -19,10 +19,10 @@ First frame: `pictures/clip-1-start.png`
 STYLE: hand-drawn 2D action anime, vertical 9:16, uneven ink outlines, flat cel colour. His side: rough marigold, vermilion and black brush ink. Her side: fine indigo, silver and white ink.
 BRAM: huge man, left; salt-grey hair combed flat back, short beard, sleeveless rust-red coat, its back bone-pale with a dark anchor shape, thick black iron anchor sword. Calm, polite.
 THE UNLIT: giants built of black roof slates, tall as houses, each face a blank black disc with one thin gold ring.
-ODILE: tall, lean woman, right; soot-brown plait in a low knot, nine brass keys fanned behind it, charcoal coat with two long thin tails, tips glowing, soot-black hands, narrow sabre. Ice-cold, fast. Seen from behind.
+ODILE: tall, lean woman, right; dark brown hair in a low bun, brass keys fanned below it, black coat, brass clasps, two long thin tails, tips glowing, soot-black hands, narrow sabre. Ice-cold, fast. Seen from behind.
 PIP: small teenager, dented brass helmet too big for the head, round glasses, plain dark work clothes, lit brass hand lamp.
 
-0.0-3.5: Same angle, slow push in. The lamp warms up blue-white and holds: the gold ring closes and the giant's slates slide back on to the roofs and lie flat. He tilts the map to the light. The lamp fades out; the slates rattle down and lock into the giant again, fist lower. Sound: lamp buzz, tiles clicking, rushing air.
+0.0-3.5: Same angle, slow push in. The lamp warms up amber and holds: the gold ring closes and the giant's slates slide back on to the roofs and lie flat. He tilts the map to the light. The lamp fades out; the slates rattle down and lock into the giant again, fist lower. Sound: lamp buzz, tiles clicking, rushing air.
 3.5-5.5: Hard cut. Flat side-on wide, locked. Eyes on the map, he lifts the sword overhead in one hand, flat side up. The fist lands on it and stops dead. Sound: one iron clack, silence.
 5.5-8.5: Hard cut. Low, camera backing away. He strolls toward us, sword on one shoulder, open map in the other hand, giving it a puzzled quarter turn. The lamp stays out, the giant frozen behind him. One beat. Then the giant drops apart into slates; the paving rolls up like a wave, lifts him a metre and sets him gently down, still turning the map. Sound: calm boots, a huge boom, calm boots.
 8.5-12.0: Hard cut. High rooftop, behind Pip at left and Odile at right beside a lit lamp. Far below, a tiny red coat strolls through the one dark stretch of a lamplit street. Slow slide forward. Sound: wind.
@@ -43,10 +43,10 @@ First frame: `pictures/clip-2-start.png`
 ```text
 STYLE: hand-drawn 2D action anime, vertical 9:16, uneven ink outlines, flat cel colour. His side: rough marigold, vermilion and black brush ink. Her side: fine indigo, silver and white ink.
 BRAM: huge man, left; salt-grey hair combed flat back, short beard, sleeveless rust-red coat, its back bone-pale with a dark anchor shape, thick black iron anchor sword. Calm, polite.
-ODILE: tall, lean woman, right; soot-brown plait in a low knot, nine brass keys fanned behind it, charcoal coat with two long thin tails, tips glowing, soot-black hands, narrow sabre. Ice-cold, fast.
+ODILE: tall, lean woman, right; dark brown hair in a low bun, brass keys fanned below it, black coat, brass clasps, two long thin tails, tips glowing, soot-black hands, narrow sabre. Ice-cold, fast.
 THE UNLIT: giants built of black roof slates, tall as houses, each face a blank black disc with one thin gold ring.
 
-0.0-3.0: Everything hangs still for one beat. Then the blow arrives late: the glass drops, shutters burst open down the street, and behind the roofs the giant cracks and topples out of sight. Neither looks round. Slow push in. Sound: one deep iron boom, glass rain.
+0.0-3.0: One still beat. Then the blow arrives late: the glass drops, shutters burst open, and behind the roofs the giant cracks and topples out of sight. Neither looks round. She lands, blade still on his. Slow push in. Sound: one deep iron boom, glass rain.
 3.0-7.0: Hard cut. Tight two-shot, locked, blades crossed between their faces. She pushes with both hands; he holds her off with one. White-hot steel hisses on black iron. He gives her question honest thought, answers, and holds up the open map between them as proof. Sound: hissing metal.
 7.0-10.5: Hard cut. The open map fills the frame. She pulls her sabre free, and one thin white-hot line runs down the paper from top to bottom. The halves slide apart, and in the gap are his sea-grey eyes: half closed, then open all the way for the first time. Slow push in. Sound: a hiss, one low drum.
 10.5-12.5: Hard cut. Flat wide, locked. He tucks both map halves inside his coat, and the empty hand closes on the grip beside the other. The street dips under his weight like a ship's deck; every lit lamp post leans in toward him like a mast. Sound: paper, iron groaning.
@@ -57,7 +57,7 @@ At 3.5s, ODILE, through her teeth: "What are you?"
 At 5.5s, BRAM, honest, a little sad: "Lost."
 At 8.4s, BRAM, very quiet, not joking: "That was my only map."
 
-KEEP: him left, her right; faces, clothes, swords as in the picture; his iron never glows; her blade is hot metal, no flames, no beam; map shows coastlines only; no strobing; no on-screen text.
+KEEP: him left, her right; faces, clothes, swords as in the picture; his iron never glows; her blade is hot metal, no flames, no beam; same map; no rolled map in his belt after shot 1; no strobing; no on-screen text.
 ```
 
 ## Clip 3: Give It a Moment
@@ -67,7 +67,7 @@ First frame: `pictures/clip-3-start.png`
 ```text
 STYLE: hand-drawn 2D action anime, vertical 9:16, uneven ink outlines, flat cel colour. His side: rough marigold, vermilion and black brush ink. Her side: fine indigo, silver and white ink.
 BRAM: huge man, left; salt-grey hair combed flat back, short beard, sleeveless rust-red coat, its back bone-pale with a dark anchor shape, thick black iron anchor sword. Calm, polite.
-ODILE: tall, lean woman, right; soot-brown plait in a low knot, nine brass keys fanned behind it, charcoal coat with two long thin tails, tips glowing, soot-black hands, narrow sabre. Ice-cold, fast.
+ODILE: tall, lean woman, right; dark brown hair in a low bun, brass keys fanned below it, black coat, brass clasps, two long thin tails, tips glowing, soot-black hands, narrow sabre. Ice-cold, fast.
 
 0.0-3.0: Iron stops the white-hot sabre and she is gone. Three ruler-straight white lines jump between the falling lamps, one cut from each. He turns the flat of his sword and stops all three without moving his feet. Each lamp she leaves goes dark. Slow tilt up. Sound: three glass chimes, three iron clangs.
 3.0-7.5: Hard cut. Flat wide, locked. He swings once and the blade passes a metre in front of her. Nothing. She glances at her untouched coat. One beat. Then, at 6.5s, the stair heaves up like a wave and throws them both into the sky. Sound: whoosh, silence, colossal boom.
@@ -92,10 +92,10 @@ First frame: `pictures/clip-4-start.png`
 ```text
 STYLE: hand-drawn 2D action anime, vertical 9:16, uneven ink outlines, flat cel colour. His side: rough marigold, vermilion and black brush ink. Her side: fine indigo, silver and white ink.
 BRAM: huge man, left; salt-grey hair combed flat back, short beard, sleeveless rust-red coat, its back bone-pale with a dark anchor shape, thick black iron anchor sword. Calm, polite.
-ODILE: tall, lean woman, right; soot-brown plait in a low knot, nine brass keys fanned behind it, charcoal coat with two long thin tails, tips glowing, soot-black hands, narrow sabre. Ice-cold, fast.
+ODILE: tall, lean woman, right; dark brown hair in a low bun, brass keys fanned below it, black coat, brass clasps, two long thin tails, tips glowing, soot-black hands, narrow sabre. Ice-cold, fast.
 THE UNLIT: giants built of black roof slates, tall as houses, each face a blank black disc with one thin gold ring.
 
-0.0-3.5: Locked wide, nearly black. The blue spark shrinks and goes out. The four gold rings stay, and more open slowly in the dark around them, ten, then dozens, at every height, all looking down. Both swords sink. Sound: two people breathing, one low note added for every ring.
+0.0-3.5: Locked wide, nearly black. The amber spark shrinks and goes out. The four gold rings stay, and more open slowly in the dark around them, ten, then dozens, at every height, all looking down. Both swords sink. Sound: two people breathing, one low note added for every ring.
 3.5-5.5: Hard cut. Close on Odile at the dead lamp, lit only by her dull orange blade, slow push in. She presses her soot-black hand to the glass to step inside. It only knocks. In the glass, the reflected gold rings vanish behind something huge coming down. Sound: knuckles on cold glass, a rush of air.
 5.5-8.5: Hard cut. Low, over her shoulder, one hard shake, then still. The fist has stopped above her. Bram is under it, the flat of his sword braced overhead on both arms, sunk to the shins in stone. A crack opens across the slate fist, then closes over like water. Sound: one crushing impact, slate sliding shut.
 8.5-12.0: Hard cut. Tight two-shot, locked. Him left, straining, still polite. Her right, badly shaken, looking from the closing crack to her own hot blade to him. Sound: grit falling, her breath slowing.
@@ -117,7 +117,7 @@ First frame: `pictures/clip-5-start.png`
 ```text
 STYLE: hand-drawn 2D action anime, vertical 9:16, uneven ink outlines, flat cel colour. His side: rough marigold, vermilion and black brush ink. Her side: fine indigo, silver and white ink.
 BRAM: huge man, left; salt-grey hair combed flat back, short beard, sleeveless rust-red coat, its back bone-pale with a dark anchor shape, thick black iron anchor sword. Calm, polite.
-ODILE: tall, lean woman, right; soot-brown plait in a low knot, nine brass keys fanned behind it, charcoal coat with two long thin tails, tips glowing, soot-black hands, narrow sabre. Ice-cold, fast.
+ODILE: tall, lean woman, right; dark brown hair in a low bun, brass keys fanned below it, black coat, brass clasps, two long thin tails, tips glowing, soot-black hands, narrow sabre. Ice-cold, fast.
 THE UNLIT: giants built of black roof slates, tall as houses, each face a blank black disc with one thin gold ring.
 PIP: small teenager, dented brass helmet too big for the head, round glasses, plain dark work clothes, lit brass hand lamp.
 
@@ -125,7 +125,7 @@ PIP: small teenager, dented brass helmet too big for the head, round glasses, pl
 3.5-6.5: Hard cut. Wide, locked. He makes one heavy swing; a beat late, three giants crack in a row. She crosses all three as one ruler-straight white line; they light up one by one and drop as tiles. Sound: three cracks, three rising notes.
 6.5-9.0: Hard cut. Very low behind them, both tiny, slow tilt up. All the gold rings go out. Then a thin gold line lights along the whole sea horizon, lifts off the water and bends over the city, dragging a blank black slate face, no eyes, no mouth, until it shuts out the sky like a pot lid. Sound: one very low note.
 9.0-11.5: Hard cut. Medium two-shot, slow push in, her blade upright between them. It cools from orange to red to black. He looks at it, then up. Sound: metal ticking.
-11.5-15.0: Hard cut. A rooftop, camera shooting up. Pip hurls the lamp overarm like a stone. Behind, shutters bang open across the dark city and hundreds of people pitch out kitchen, ship's and bedside lamps, heavy, lit blue-white, tumbling up past us. Sound: shutters, roaring voices.
+11.5-15.0: Hard cut. A rooftop, camera shooting up. Pip hurls the lamp overarm like a stone. Behind, shutters bang open across the dark city and hundreds of people pitch out kitchen, ship's and bedside lamps, heavy, lit warm amber, tumbling up past us. Sound: shutters, roaring voices.
 
 SPOKEN
 At 5.2s, ODILE, one number per lit giant: "One. Two. Three."
@@ -142,7 +142,7 @@ First frame: `pictures/clip-6-start.png`
 ```text
 STYLE: hand-drawn 2D action anime, vertical 9:16, uneven ink outlines, flat cel colour. His side: rough marigold, vermilion and black brush ink. Her side: fine indigo, silver and white ink.
 BRAM: huge man, left; salt-grey hair combed flat back, short beard, sleeveless rust-red coat, its back bone-pale with a dark anchor shape, thick black iron anchor sword. Calm, polite.
-ODILE: tall, lean woman, right; soot-brown plait in a low knot, nine brass keys fanned behind it, charcoal coat with two long thin tails, tips glowing, soot-black hands, narrow sabre. Ice-cold, fast.
+ODILE: tall, lean woman, right; dark brown hair in a low bun, brass keys fanned below it, black coat, brass clasps, two long thin tails, tips glowing, soot-black hands, narrow sabre. Ice-cold, fast.
 
 0.0-2.5: Up they go, lamp to lamp, one ruler-straight white line with a rough marigold thread in it, lamps going dark below. Camera climbs with them. Sound: glass chimes up a scale.
 2.5-6.0: Hard cut. Flat wide, locked. She lets go. He swings once, turning with the iron like a ship's boom coming across: one dry marigold stroke, level as a horizon, no flames, no curl, edge to edge. Nothing. One still beat. Then a crack runs across the black face, and she enters it as a thin white line. Sound: whoosh, silence, one long crack.
