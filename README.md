@@ -4,6 +4,8 @@ A 90-second vertical action anime about a sword duel, made with AI pictures and 
 
 **Bram Kedge** is a huge, calm, polite swordsman on the wrong island, with a map of some other one. He fights with one long iron bar forged from a ship's anchor. **Captain Odile Cresset** keeps the lamps lit in a city where it is always night. She jumps from lamp to lamp with a white-hot sabre. She sees a man strolling through the dark, decides he must be one of the giants, and attacks first.
 
+![Bram Kedge blocks Captain Odile Cresset's glowing sabre on a dark city street while a stone giant with an eclipse for a face leans over the roofs](pictures/clip-2-start.png)
+
 All characters and places here are original.
 
 ## Where it stands
@@ -11,7 +13,7 @@ All characters and places here are original.
 - [x] Both fighters designed
 - [x] Picture prompts for the fighters and the clash
 - [x] Story and prompts for all six clips
-- [ ] Both fighters and the clash added to `pictures/`
+- [x] Both fighters and the clash added to `pictures/`
 - [ ] Starting pictures for clips 1, 3, 4, 5 and 6
 - [ ] Five-second motion test
 - [ ] Six clips made
