@@ -15,7 +15,7 @@ All characters and places here are original.
 - [x] Story and prompts for all six clips
 - [x] Both fighters and the clash added to `pictures/`
 - [ ] Starting pictures for clips 1, 3, 4, 5 and 6
-- [ ] Five-second motion test
+- [x] Five-second motion test, in `tests/`
 - [ ] Six clips made
 - [ ] Edited together with sound
 
@@ -28,5 +28,6 @@ All characters and places here are original.
 | `video-prompts.md` | Kling 4.5 prompts for the six clips |
 | `characters/` | Picture prompts for both fighters and the clash |
 | `pictures/` | The finished paintings go here |
+| `tests/` | The same five seconds in Kling 4.5 and MiniMax H3 |
 | `budget.md` | What the video costs on each site |
 | `first-version/` | An earlier version with other characters, kept for its timing and sound |
